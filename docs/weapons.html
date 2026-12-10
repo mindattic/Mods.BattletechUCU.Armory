@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MechCommander weapons survey</title>
+<meta name="claude:search" content="A survey of every weapon in BATTLETECH (with the UCU update and its DLC) and in MechWarrior 5: Mercenaries and Clans, marking which are already in BATTLETECH and how each missing one could be added. It compares BATTLETECH's numbers with the tabletop rules and lays out the recipe for adding and distributing a weapon. Styled like a BattleTech record sheet: white paper, black rules, one red accent, a filterable table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference survey for the mod's author, dense and exact
+   IDEA a BattleTech record sheet / technical readout: ruled boxes, condensed headings, weapon tables
+   PICTURE a tally board: one bar per game, split into in-game / data-only / needs-code, the finding as title
+   COLOUR paper white, ink black, record-sheet red #c8102e as the one accent, pale grey rules; night gunmetal
+   TYPE Barlow Condensed 700 for headings and figures + Barlow for text
+   LAYOUT laptop: title and figures across the top, tally board full width beneath; then rules, recipe, master table. phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b6068,#9aa0a8);--rule:light-dark(#d9dbde,#30343a);--red:light-dark(#c8102e,#ff5a6e);--data:light-dark(#3f6f9e,#7fb0e0);--code:light-dark(#b9770e,#f0b24a);--have:light-dark(#111214,#e9eaec);--soft:light-dark(#f3f4f5,#1d2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.fig-n{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05}
+h1{font-size:clamp(32px,4.6vw,52px);margin:0 0 12px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(26px,3vw,34px);margin:0 0 10px;text-wrap:balance}
+h3{font-size:21px;margin:18px 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.lede{font-size:17px;color:var(--mute);max-width:72ch}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;font-weight:600}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;border:2px solid var(--ink);margin:22px 0}
+.figs div{padding:12px 14px;border-right:1px solid var(--rule)}
+.figs div:last-child{border-right:0}
+.fig-n{font-size:clamp(34px,4vw,46px);display:block}
+.figs small{color:var(--mute);font-size:14px}
+.board{border:2px solid var(--ink);padding:18px clamp(12px,2vw,22px)}
+.row{display:grid;grid-template-columns:minmax(8em,14em) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.row:last-of-type{border-bottom:0}
+.row b{font-family:"Barlow Condensed",sans-serif;font-size:20px}
+.bar{display:flex;height:30px;border:1px solid var(--ink)}
+.bar span{height:100%}
+.n{font-family:"Barlow Condensed",sans-serif;font-size:20px;white-space:nowrap;text-align:right}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px;border:1px solid var(--ink)}
+.have{background:var(--have)}.data{background:var(--data)}.code{background:var(--code)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+ol,ul{padding-left:1.2em;margin:0 0 12px;max-width:72ch}
+li{margin:4px 0}
+code{font-size:14px;background:var(--soft);padding:1px 5px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-family:"Barlow Condensed",sans-serif;font-size:16px;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:6px 8px;vertical-align:top}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 7px;border:1px solid currentColor;white-space:nowrap}
+.t-have{color:var(--ink)}.t-data{color:var(--data)}.t-code{color:var(--code)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.tools button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;background:var(--bg);color:var(--ink);border:1px solid var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tools input{font:16px Barlow,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);width:min(100%,18em)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{font-size:14px;color:var(--mute)}
+.alt{background:var(--soft)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row .bar{grid-column:1/-1;grid-row:2}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1 id="title">Most MechWarrior 5 weapons can come to BATTLETECH as data alone</h1>
+<p class="lede">A survey for <b>Mods.BattletechUCU.MechCommander.Armory</b>: every weapon in BATTLETECH (UCU 2.4.4-5B with Heavy Metal), MechWarrior 5: Mercenaries and MechWarrior 5: Clans, whether BATTLETECH has it, and how to add the rest by reusing the game's own models, effects and sounds. For review later; the current work is SeamlessCoop and BattleLog.</p>
+<div class="figs" id="figs"></div>
+<div class="board" aria-label="Weapons by source and how they would arrive">
+<div id="bars"></div>
+<div class="key"><span><i class="have"></i>Already in BATTLETECH</span><span><i class="data"></i>Not implemented: data only (JSON, reused assets)</span><span><i class="code"></i>Not implemented: needs code (a Harmony patch)</span></div>
+</div>
+<nav class="nav"><a href="#rules">Tabletop rules?</a><a href="#recipe">Adding a weapon</a><a href="#spread">Spreading it through Campaign and Career</a><a href="#table">Every weapon</a><a href="#sources">Sources</a></nav>
+</div></section>
+
+<section class="band alt" id="rules"><div class="wrap">
+<h2>BATTLETECH keeps tabletop ranges but rescales damage and heat</h2>
+<p>Read from the game's own weapon files. Ranges are the tabletop's hexes at 30 m each (a medium laser's 9 hexes are 270 m; a PPC's 3-hex minimum is 90 m). Damage is about five times the tabletop's, against armor scaled the same way, but not exactly: small lasers, autocannons and SRMs were buffed. Heat is its own scale, tuned per weapon.</p>
+<div class="scroll"><table class="stack" id="tt"><thead><tr><th>Weapon</th><th>Tabletop damage</th><th>BATTLETECH damage</th><th>Tabletop heat</th><th>BATTLETECH heat</th><th>Tabletop range (hexes)</th><th>BATTLETECH range (m)</th></tr></thead><tbody></tbody></table></div>
+<div class="cols" style="margin-top:20px">
+<div><h3>Same as the tabletop</h3><ul>
+<li>Range brackets in hexes ×30 m, minimum ranges for PPC, AC/2, AC/5, Gauss and LRMs.</li>
+<li>Locations (head, torsos front and rear, arms, legs), armor then structure, critical hits on exposed structure, ammo explosions.</li>
+<li>Cluster weapons roll each missile or pellet (LRM, SRM, LB-X).</li>
+<li>Tonnage and critical slots close to the tabletop (BATTLETECH calls slots "inventory size").</li>
+</ul></div>
+<div><h3>Different from the tabletop</h3><ul>
+<li>To-hit is a percentage from the pilot's Gunnery, not a 2d6 target number. Short and medium range are merged: no penalty until long range (+4 to hit).</li>
+<li>Heat runs to 100 with an overheat level at 60%; a heat sink sheds 3 a turn (double 6), not 1 (2).</li>
+<li>Stability and knockdown (each weapon's "Instability") replace piloting-skill rolls for falls.</li>
+<li>Evasion pips from movement replace target movement modifiers; called shots and Precision Strike are Morale abilities.</li>
+<li>Rounds are split into initiative phases by weight class, not simultaneous fire.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="recipe"><div class="wrap">
+<h2>A new weapon is one JSON file that borrows an existing weapon's model, effect and sound</h2>
+<div class="cols">
+<div><ol>
+<li><b>Copy the nearest weapon's <code>WeaponDef</code></b> (for an MRM, the SRM 6). Give it a new <code>Description.Id</code> (<code>Weapon_MRM_MRM10_0-STOCK</code>), <code>UIName</code>, cost, rarity and manufacturer.</li>
+<li><b>Set the numbers</b> on BATTLETECH's scale: <code>Damage</code> per shot, <code>ShotsWhenFired</code>, <code>HeatGenerated</code>, <code>Instability</code>, <code>MinRange</code>, <code>RangeSplit</code> [short, medium, long], <code>MaxRange</code>, <code>Tonnage</code>, <code>InventorySize</code>, <code>AccuracyModifier</code>, <code>CriticalChanceMultiplier</code>.</li>
+<li><b>Reuse assets:</b> keep <code>PrefabIdentifier</code> (the model on the Mech), <code>WeaponEffectID</code> (the shot and its sound) and the icon. <code>Type</code> and <code>WeaponSubType</code> are fixed lists in the game's code, so a new weapon takes the closest existing one: it decides how hits are rolled (cluster or single) and how the AI rates it.</li>
+<li><b>Ammo, if any:</b> an <code>AmmunitionDef</code> and an <code>AmmunitionBoxDef</code>; a new ammo kind is a line in the data-driven <code>enums/AmmoCategory.json</code>.</li>
+<li><b>Ship it with ModTek:</b> the mod's <code>mod.json</code> manifest lists the files (<code>"Type": "WeaponDef", "Path": "weapon"</code>). No game file is changed.</li>
+</ol></div>
+<div><h3>When code is needed</h3>
+<p>Only when the weapon behaves in a way no existing weapon does. Each is a small Harmony patch in the Armory mod:</p>
+<ul>
+<li><b>Streak SRM:</b> all missiles hit or none fire (patch the hit roll for that weapon).</li>
+<li><b>ATM, LB-X solid slug, chemical lasers:</b> switching ammo or fire mode in battle.</li>
+<li><b>Rifles:</b> less damage against heavy armor.</li>
+<li><b>Hand-held melee weapons</b> (hatchets, swords, maces, claws): add their damage and effects to the Mech's melee attack.</li>
+</ul>
+<p class="note">Any code stays deterministic (same result on every co-op player's game) so SeamlessCoop battles stay in step.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="spread"><div class="wrap">
+<h2>Shops, salvage and enemy loadouts carry a weapon into both Campaign and Career</h2>
+<div class="cols">
+<div><ul>
+<li><b>Shops:</b> each planet's store is built from <code>itemCollections/*.csv</code> (faction stores, Star League, black market; 309 lists in UCU). Adding rows with a weight puts the weapon on sale where it fits (Clan tech only in the black market or late).</li>
+<li><b>Salvage:</b> what enemies carry drops. A Harmony pass at contract start can swap a share of stock weapons in enemy lances for new ones, seeded by the contract so every player gets the same.</li>
+<li><b>Mech variants:</b> new <code>MechDef</code> loadouts that use the new weapons, for stores, salvage and enemy lances.</li>
+</ul></div>
+<div><ul>
+<li><b>Campaign and Career</b> use the same shops, salvage and lance lists, so one set of data covers both; Career-only tuning goes by the start date and the system's tags.</li>
+<li><b>Matching:</b> each weapon's numbers come from its tabletop values through the conversion above (damage about ×5, ranges ×30 m, heat on BATTLETECH's scale), then a balance pass against the stock weapon it replaces.</li>
+<li><b>Timeline:</b> UCU's 3025 to 3050 timeline gates Clan and late Inner Sphere tech by date tags.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="table"><div class="wrap">
+<h2>Every weapon</h2>
+<p class="note">"In" lists where a weapon exists: BT = BATTLETECH (UCU, with Heavy Metal), MW5 = MechWarrior 5: Mercenaries with its DLC, Clans = MechWarrior 5: Clans. BATTLETECH figures are the stock version's. MW5 rows marked "unverified" came from a partial read of the wiki and need checking.</p>
+<div class="tools" role="group" aria-label="Filter">
+<button id="f-all" aria-pressed="true">All</button><button id="f-have" aria-pressed="false">Implemented</button><button id="f-data" aria-pressed="false">Data only</button><button id="f-code" aria-pressed="false">Needs code</button>
+<input id="q" type="search" placeholder="Find a weapon" aria-label="Find a weapon">
+</div>
+<div class="scroll"><table class="stack" id="all"><thead><tr><th>Weapon</th><th>In</th><th>Status</th><th>BATTLETECH stats (dmg × shots / heat / range m / tons)</th><th>Plan</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="count"></p>
+</div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+<h2>Sources</h2>
+<ul>
+<li>BATTLETECH: UCU 2.4.4-5B's own files (<code>StreamingAssets/data/weapon</code>, the Heavy Metal asset bundle, <code>constants</code>, <code>heatsinks</code>, <code>itemCollections</code>) and the game's code (WeaponType and WeaponSubType lists).</li>
+<li><a href="https://www.sarna.net/wiki/MechWarrior_5:_Mercenaries/Equipment">Sarna: MechWarrior 5: Mercenaries / Equipment</a> (ballistic and laser tables read in full; the rest only in part).</li>
+<li><a href="https://www.sarna.net/wiki/MechWarrior_5:_Clans/Equipment">Sarna: MechWarrior 5: Clans / Equipment</a> (names only).</li>
+<li><a href="https://mw5mercs.com/dlc/chaos-reign">MechWarrior 5: Chaos Reign DLC page</a> and <a href="https://www.sarna.net/wiki/MechWarrior_5:_Mercenaries">Sarna: MechWarrior 5: Mercenaries</a> (DLC additions).</li>
+<li>Tabletop values: the standard BattleTech rules (TechManual) for each weapon.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const BT=[["Autocannon_AC10","AC/10","Ballistic",60,1,12,0,450,12],["Autocannon_AC2","AC/2","Ballistic",25,1,4,120,720,6],["Autocannon_AC20","AC/20","Ballistic",100,1,24,0,270,14],["Autocannon_AC5","AC/5","Ballistic",45,1,8,90,540,8],["Autocannon_LB10X","LB 10-X","Ballistic",10,8,10,0,450,11],["Autocannon_LB20X","LB 20-X","Ballistic",20,6,20,0,270,14],["Autocannon_LB2X","LB 2-X","Ballistic",4,12,2,120,720,5],["Autocannon_LB5X","LB 5-X","Ballistic",6,10,6,90,540,8],["Autocannon_UAC10","UAC/10","Ballistic",60,2,24,0,450,13],["Autocannon_UAC2","UAC/2","Ballistic",25,2,8,120,720,7],["Autocannon_UAC20","UAC/20","Ballistic",100,2,48,0,270,15],["Autocannon_UAC5","UAC/5","Ballistic",45,2,16,90,540,9],["COIL_COIL-L","COIL-L","Energy",35,1,70,0,450,4],["COIL_COIL-M","COIL-M","Energy",25,1,50,0,270,3],["COIL_COIL-S","COIL-S","Energy",15,1,30,0,150,2],["Flamer_Flamer","Flamer","Energy",5,1,0,0,90,1],["Gauss_Gauss","Gauss Rifle","Ballistic",75,1,5,180,660,15],["Inferno_Inferno2","SRM Infernos","Missile",2,2,3,0,270,3],["LRM_LRM10","LRM 10","Missile",4,10,10,180,630,5],["LRM_LRM15","LRM 15","Missile",4,15,14,180,630,7],["LRM_LRM20","LRM 20","Missile",4,20,18,180,630,10],["LRM_LRM5","LRM 5","Missile",4,5,6,180,630,2],["Laser_LargeLaser","Large Laser","Energy",40,1,18,0,450,5],["Laser_LargeLaserER","ER Large Laser","Energy",45,1,25,0,570,5],["Laser_LargeLaserPulse","Large Pulse Laser","Energy",55,1,30,0,450,7],["Laser_MediumLaser","Medium Laser","Energy",25,1,12,0,270,1],["Laser_MediumLaserER","ER Medium Laser","Energy",35,1,20,0,360,1],["Laser_MediumLaserPulse","Medium Pulse Laser","Energy",40,1,20,0,270,2],["Laser_SmallLaser","Small Laser","Energy",20,1,6,0,90,0.5],["Laser_SmallLaserER","ER Small Laser","Energy",30,1,10,0,150,0.5],["Laser_SmallLaserPulse","Small Pulse Laser","Energy",35,1,12,0,90,1],["MachineGun_MachineGun","Machine Gun","Ballistic",3,5,0,0,90,0.5],["Mortar_MechMortar","Mech Mortar","Artillery",30,1,60,0,450,12],["Mortar_Thumper","Thumper","Artillery",30,1,60,0,450,1],["Narc_Standard","Narc Beacon","Support",1,1,0,0,270,3],["PPC_PPC","PPC","Energy",50,1,35,90,540,7],["PPC_PPCER","ER PPC","Energy",60,1,45,0,690,7],["PPC_PPCSnub","Snub-Nose PPC","Energy",15,5,35,0,360,6],["SRM_SRM2","SRM 2","Missile",8,2,4,0,270,1],["SRM_SRM4","SRM 4","Missile",8,4,8,0,270,2],["SRM_SRM6","SRM 6","Missile",8,6,12,0,270,3],["TAG_Standard","TAG","Support",1,1,5,0,270,1]];
+// Which MW5 games have each BATTLETECH weapon.
+const BT_IN={"AC/2":"BT, MW5","AC/5":"BT, MW5","AC/10":"BT, MW5","AC/20":"BT, MW5","LB 2-X":"BT, MW5, Clans","LB 5-X":"BT, MW5, Clans","LB 10-X":"BT, MW5, Clans","LB 20-X":"BT, MW5, Clans","UAC/2":"BT, MW5, Clans","UAC/5":"BT, MW5, Clans","UAC/10":"BT, MW5, Clans","UAC/20":"BT, MW5, Clans","Gauss Rifle":"BT, MW5, Clans","Machine Gun":"BT, MW5, Clans","Flamer":"BT, MW5, Clans","Small Laser":"BT, MW5","Medium Laser":"BT, MW5","Large Laser":"BT, MW5","ER Small Laser":"BT, MW5, Clans","ER Medium Laser":"BT, MW5, Clans","ER Large Laser":"BT, MW5, Clans","Small Pulse Laser":"BT, MW5, Clans","Medium Pulse Laser":"BT, MW5, Clans","Large Pulse Laser":"BT, MW5, Clans","PPC":"BT, MW5","ER PPC":"BT, MW5, Clans","SRM 2":"BT, MW5, Clans","SRM 4":"BT, MW5, Clans","SRM 6":"BT, MW5, Clans","LRM 5":"BT, MW5, Clans","LRM 10":"BT, MW5, Clans","LRM 15":"BT, MW5, Clans","LRM 20":"BT, MW5, Clans","SRM Infernos":"BT, MW5","Narc Beacon":"BT, Clans","TAG":"BT, Clans"};
+const BT_NOTE={"COIL-S":"BATTLETECH's own (Heavy Metal).","COIL-M":"BATTLETECH's own (Heavy Metal).","COIL-L":"BATTLETECH's own (Heavy Metal).","Mech Mortar":"BATTLETECH's own (Heavy Metal); the base for Arrow IV.","Thumper":"BATTLETECH's own artillery piece.","SRM Infernos":"Only the 2-tube launcher; SRM 4 and 6 Infernos are a data-only addition."};
+// Not in BATTLETECH: [name, in, kind ("data" | "code"), plan, verified]
+const MISS=[
+["Light AC/2","MW5","data","Copy AC/2: 4 t, 1 slot, shorter range (TT 6/12/18 hexes); same model and effect.",1],
+["Light AC/5","MW5","data","Copy AC/5: 5 t, 2 slots, TT 5/10/15 hexes.",1],
+["Burst-fire AC/2, /5, /10, /20","MW5","data","Variants of each AC: 2-3 shots per attack at lower damage each (ShotsWhenFired), same heat.",1],
+["Rapid-fire AC/2, /5, /10, /20","MW5","data","Variants with 5+ small shots; reuse the UAC effect for the stream.",1],
+["LB-X solid slug (2, 5, 10, 20)","MW5, Clans","data","A separate single-shot variant of each LB-X now; switching ammo in battle later needs code.",1],
+["LB-X solid burst (2, 5, 10, 20)","MW5, Clans","data","Variant with 2-3 solid shots.",1],
+["Light Machine Gun","MW5, Clans","data","Copy MG: 0.25 t, longer range (TT 2/4/6), 1 dmg a bullet.",1],
+["Heavy Machine Gun","MW5, Clans","data","Copy MG: 1 t, short range (TT 1/2), 3 dmg a bullet.",1],
+["Light / Medium / Heavy Rifle","MW5","code","Autocannon type with the AC effect (data); their reduced damage against heavy armor needs a damage patch.",1],
+["Burst-fire Rifles","MW5","code","As rifles, 2-3 shots.",1],
+["Binary Laser (Blazer)","MW5","data","Laser type, LargeLaser subtype: 9 t, 4 slots, 12 TT dmg, 16 TT heat; reuse the large-laser beam.",1],
+["Short-burst Small / Medium / Large / ER Large Laser","MW5","data","Laser with ShotsWhenFired 3 at a third of the damage each; pulse effect.",1],
+["Chemical Small / Medium / Large Laser","MW5","code","Laser that uses ammo; test whether lasers accept AmmoCategory, else a patch.",0],
+["X-Pulse Small / Medium / Large Laser","MW5","data","Pulse subtypes with a bigger accuracy bonus and more heat (TT 3/6/9 dmg).",0],
+["PPC-X","MW5","data","PPC variant (Solaris); higher damage, lower heat.",0],
+["Streak SRM 2 / 4 / 6","MW5, Clans","code","SRM data plus a patch: if the first missile hits, all hit; otherwise it doesn't fire.",0],
+["Streamfire SRM 2 / 4 / 6","MW5","data","SRM variants firing in a tight stream (lower spread).",0],
+["SRM 4 / 6 Infernos","MW5","data","Copy BATTLETECH's Infernos (2-tube) to 4 and 6 tubes; same heat-damage ammo.",0],
+["MRM 10 / 20 / 30 / 40","MW5","data","SRM type (direct fire, clustered), 1 TT dmg a missile, TT 3/8/15 hexes, 3/7/10/12 t, poor accuracy.",1],
+["ATM 3 / 6 / 9 / 12","MW5","code","Data with standard ammo now (2 TT dmg a missile, min 4, 5/10/15 hexes); ER and HE ammo modes need code.",0],
+["Arrow IV","MW5, Clans","data","Copy the Mech Mortar (indirect, area damage); 15 t, long range. Guided by TAG later (code).",1],
+["Clan Gauss Rifle","MW5, Clans","data","Gauss variant: 12 t, 6 slots, Clan tags.",1],
+["Clan UAC/2, /5, /10, /20","MW5, Clans","data","UAC variants lighter and longer-ranged, Clan tags.",1],
+["Clan LB 2-X to 20-X","Clans","data","LB-X variants lighter and longer-ranged.",1],
+["Clan ER Small / Medium / Large Laser","MW5, Clans","data","ER laser variants: TT 5/7/10 dmg at more heat and range.",1],
+["Clan Small / Medium / Large Pulse Laser","MW5, Clans","data","Pulse variants: lighter, longer-ranged.",1],
+["Clan ER PPC","MW5, Clans","data","ER PPC variant: TT 15 dmg, 15 heat, 6 t.",1],
+["Clan Heavy Small / Medium / Large Laser","MW5","data","Laser variants: TT 6/10/16 dmg, accuracy penalty (AccuracyModifier).",1],
+["Clan Light / Heavy Machine Gun","MW5","data","As the Inner Sphere light and heavy MG, lighter.",1],
+["Clan Flamer","MW5, Clans","data","Flamer variant: 0.5 t.",1],
+["Clan SRM / LRM / Streak launchers","Clans","data","Lighter variants of each launcher (Streak behaviour as above needs code).",0],
+["Melee weapons: Hatchet, Sword, Mace, Claws, Axe, Hammer, Lance, Katana and others","MW5","code","An equipment piece that raises the Mech's melee damage (status effect, data); its own attack and animation need code.",0]
+];
+const TT=[["Small Laser",3,"20",1,"6","1 / 2 / 3","0 / 90"],["Medium Laser",5,"25",3,"12","3 / 6 / 9","0 / 270"],["Large Laser",8,"40",8,"18","5 / 10 / 15","0 / 450"],["PPC",10,"50",10,"35","min 3, 6 / 12 / 18","90 / 540"],["ER PPC",10,"60",15,"45","7 / 14 / 23","0 / 690"],["AC/2",2,"25",1,"4","min 4, 8 / 16 / 24","120 / 720"],["AC/5",5,"45",1,"8","min 3, 6 / 12 / 18","90 / 540"],["AC/10",10,"60",3,"12","5 / 10 / 15","0 / 450"],["AC/20",20,"100",7,"24","3 / 6 / 9","0 / 270"],["Gauss Rifle",15,"75",1,"5","min 2, 7 / 15 / 22","180 / 660"],["SRM 6","2 a missile","8 a missile",4,"12","3 / 6 / 9","0 / 270"],["LRM 20","1 a missile","4 a missile",6,"18","min 6, 7 / 14 / 21","180 / 630"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rows=[...BT.map(w=>({name:w[1],in:BT_IN[w[1]]||"BT",kind:"have",stats:(w[4]>1?w[3]+" × "+w[4]:w[3])+" / "+w[5]+" / "+(w[6]?w[6]+"–":"")+w[7]+" / "+w[8]+" t",plan:BT_NOTE[w[1]]||"In the game now; nothing to do.",cat:w[2]})),
+ ...MISS.map(m=>({name:m[0],in:m[1],kind:m[2],stats:"",plan:m[3]+(m[4]?"":" (unverified MW5 entry)")}))];
+const count=k=>rows.filter(r=>r.kind===k).length;
+const mw5=rows.filter(r=>/MW5|Clans/.test(r.in));
+document.getElementById("figs").innerHTML=[[BT.length,"weapons in BATTLETECH now"],[MISS.length,"MW5 weapons it lacks"],[count("data"),"of those as data only"],[count("code"),"of those need code"]].map(f=>`<div><span class="fig-n">${f[0]}</span><small>${esc(f[1])}</small></div>`).join("");
+const tally=[["BATTLETECH (UCU)",rows.filter(r=>/BT/.test(r.in))],["MechWarrior 5: Mercenaries",rows.filter(r=>/MW5/.test(r.in))],["MechWarrior 5: Clans",rows.filter(r=>/Clans/.test(r.in))]];
+const most=Math.max(...tally.map(t=>t[1].length));
+document.getElementById("bars").innerHTML=tally.map(([n,list])=>{const h=list.filter(r=>r.kind==="have").length,d=list.filter(r=>r.kind==="data").length,c=list.filter(r=>r.kind==="code").length,w=x=>(100*x/most).toFixed(2)+"%";
+ return `<div class="row"><b>${esc(n)}</b><div class="bar" style="width:${w(list.length)}" title="${h} in BATTLETECH, ${d} data only, ${c} need code"><span class="have" style="flex:${h}"></span><span class="data" style="flex:${d}"></span><span class="code" style="flex:${c}"></span></div><span class="n">${h} · ${d} · ${c}</span></div>`}).join("");
+document.querySelector("#tt tbody").innerHTML=TT.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${esc(r[1])}</td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td><td class="num">${esc(r[4])}</td><td>${esc(r[5])}</td><td class="num">${esc(r[6])}</td></tr>`).join("");
+const label={have:["Implemented","t-have"],data:["Not implemented: data only","t-data"],code:["Not implemented: needs code","t-code"]};
+let filter="all";
+const draw=()=>{const q=document.getElementById("q").value.trim().toLowerCase();
+ const list=rows.filter(r=>(filter==="all"||r.kind===filter)&&(!q||(r.name+" "+r.plan).toLowerCase().includes(q)));
+ document.querySelector("#all tbody").innerHTML=list.map(r=>`<tr><td><b>${esc(r.name)}</b></td><td style="white-space:nowrap">${esc(r.in)}</td><td><span class="tag ${label[r.kind][1]}">${label[r.kind][0]}</span></td><td class="num">${esc(r.stats)}</td><td>${esc(r.plan)}</td></tr>`).join("");
+ document.getElementById("count").textContent=list.length+" of "+rows.length+" weapons shown.";};
+for(const k of ["all","have","data","code"]) document.getElementById("f-"+k).addEventListener("click",()=>{filter=k;for(const j of ["all","have","data","code"]) document.getElementById("f-"+j).setAttribute("aria-pressed",String(j===k));draw();});
+document.getElementById("q").addEventListener("input",draw);
+draw();
+}
+</script>
+</body>
+</html>
