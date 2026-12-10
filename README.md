@@ -1,6 +1,6 @@
 # BattletechUCU Armory
 
-**Now in the game:** 47 new weapons (phase 1). Each is cloned from a stock weapon with new stats, generated from `data/weapons.csv` by `tools/gen.py` and sold in the game's high-tech stores. Edit the table, run `python tools/gen.py`, then build.
+**Now in the game:** 65 new weapons, all of phase 1 (18 of them need the Heavy Metal DLC and load only for its owners). Each is cloned from a stock weapon with new stats, generated from `data/weapons.csv` by `tools/gen.py` and sold in the game's high-tech stores. Edit the table, run `python tools/gen.py`, then build.
 
 Planned mod for **BATTLETECH UCU**, part of the **BattletechUCU** mods: more weapons and equipment from MechWarrior 5 (Mercenaries and Clans), added by reusing BATTLETECH's own models, effects and sounds, and spread through shops, salvage and enemy loadouts in both Campaign and Career.
 

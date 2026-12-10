@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using Mods.BattletechUCU.Shared;
 
@@ -18,8 +19,10 @@ namespace Mods.BattletechUCU.Armory
             Log.Open(Path.Combine(modDirectory, "Mods.BattletechUCU.Armory.log"));
             var a = (AssemblyInformationalVersionAttribute)Attribute.GetCustomAttribute(typeof(Main).Assembly, typeof(AssemblyInformationalVersionAttribute));
             // The weapons are data (data\\weapon, data\\merges in the mod.json Manifest): ModTek loads them, no code runs for them.
-            int weapons = Directory.Exists(Path.Combine(modDirectory, "data", "weapon")) ? Directory.GetFiles(Path.Combine(modDirectory, "data", "weapon"), "*.json").Length : 0;
-            Log.Info("Mods.BattletechUCU.Armory loaded v" + (a?.InformationalVersion ?? "?") + ": " + weapons + " weapons in the shops (data\\weapon; plan: docs\\plan.md)");
+            // data\\weapon, plus data\\weapon-<DLC> folders that ModTek loads only for owners of that DLC (RequiredContentPack).
+            string data = Path.Combine(modDirectory, "data");
+            int weapons = Directory.Exists(data) ? Directory.GetDirectories(data, "weapon*").Sum(d => Directory.GetFiles(d, "*.json").Length) : 0;
+            Log.Info("Mods.BattletechUCU.Armory loaded v" + (a?.InformationalVersion ?? "?") + ": " + weapons + " weapons in the shops, DLC ones included (data\\weapon*; plan: docs\\plan.md)");
         }
     }
 }

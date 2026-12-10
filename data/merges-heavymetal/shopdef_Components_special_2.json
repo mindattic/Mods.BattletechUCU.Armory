@@ -1,0 +1,81 @@
+{
+  "TargetID": "shopdef_Components_special_2",
+  "Instructions": [
+    {
+      "JSONPath": "Specials",
+      "Action": "ArrayConcat",
+      "Value": [
+        {
+          "ID": "Weapon_Autocannon_LB2XS_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB5XS_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB10XS_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB20XS_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB2XB_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB5XB_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB10XB_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_LB20XB_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Inferno_INF4_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Inferno_INF6_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        }
+      ]
+    }
+  ]
+}

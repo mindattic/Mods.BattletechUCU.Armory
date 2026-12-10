@@ -15,6 +15,16 @@
     {
       "Type": "AdvancedJSONMerge",
       "Path": "data/merges"
+    },
+    {
+      "Type": "WeaponDef",
+      "Path": "data/weapon-heavymetal",
+      "RequiredContentPack": "heavymetal"
+    },
+    {
+      "Type": "AdvancedJSONMerge",
+      "Path": "data/merges-heavymetal",
+      "RequiredContentPack": "heavymetal"
     }
   ],
   "DependsOn": [],

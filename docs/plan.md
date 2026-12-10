@@ -11,17 +11,24 @@
 Files: 99 WeaponDefs, 14 AmmunitionDefs and 14 AmmunitionBoxDefs, 127 JSON files in all, for the stock (no "+") version of each. The "+", "++" and "+++" manufacturer variants, as stock weapons have, come later from the same table.
 
 ## Status
-**Phase 1 is in (2026-12-10): 47 weapons.** They are every phase 1 weapon whose base weapon is in the core game's data:
-- burst and rapid ACs;
-- light and heavy MGs;
-- Binary, short-burst and X-Pulse lasers;
-- PPC-X;
-- Streamfire SRMs;
-- hot-loaded LRMs;
-- Clan ER, pulse and heavy lasers;
-- the Clan ER PPC, Gauss, MGs, flamer, SRMs and LRMs.
+**Phase 1 is in (2026-12-10): all 65 weapons.**
+- **Core game (47):**
+  - burst and rapid ACs;
+  - light and heavy MGs;
+  - Binary, short-burst and X-Pulse lasers;
+  - PPC-X;
+  - Streamfire SRMs;
+  - hot-loaded LRMs;
+  - Clan ER, pulse and heavy lasers;
+  - the Clan ER PPC, Gauss, MGs, flamer, SRMs and LRMs.
+- **Built on Heavy Metal DLC weapons (18):**
+  - LB-X slug and burst variants;
+  - Clan UACs and LB-Xs;
+  - SRM 4/6 Infernos.
 
-All 47 are sold through the game's high-tech stores (`shopdef_Components_special_1-3`; Clan and experimental tech only in `_3`). The remaining 18 phase 1 weapons are the Clan UAC and LB-X families and the LB-X slug/burst and SRM Inferno variants. They clone Heavy Metal and Flashpoint DLC weapons, whose data is in DLC asset bundles, and come next.
+  Their stock weapons are read from the DLC's asset bundle (`tools/dlc.py`). They load only for players who own Heavy Metal: mod.json gives their folders `"RequiredContentPack": "heavymetal"`.
+
+All 65 are sold through the game's high-tech stores (`shopdef_Components_special_1-3`; Clan and experimental tech only in `_3`). Phase 2 (new ammo: MRM, Arrow IV, light ACs) is next.
 
 ## How each weapon is made
 1. **One table, many files.** `data/weapons.csv` gives each weapon:

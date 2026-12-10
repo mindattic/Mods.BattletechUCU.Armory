@@ -4,9 +4,15 @@ Each row clones a stock weapon from the installed game (its model, effect, sound
 and the AI treat it like the weapon it is built on) and changes the fields in its "set" column. Output, committed:
   data/weapon/<id>.json            one WeaponDef per row (ModTek manifest type WeaponDef)
   data/merges/<shop>.json          AdvancedJSONMerge: adds the rows to the game's shops (ArrayConcat on Specials)
+A row whose stock weapon is a DLC's (Heavy Metal's UAC, LB-X, Inferno; read from its asset bundle by tools/dlc.py)
+goes to data/weapon-<pack>/ and data/merges-<pack>/ instead, which mod.json loads with "RequiredContentPack": a player
+without that DLC never sees those weapons.
 Run: python tools/gen.py [path to BATTLETECH-UCU]   (the default is the owner's install)
 """
 import csv, json, os, shutil, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dlc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = sys.argv[1] if len(sys.argv) > 1 else r"D:\Games\Steam\steamapps\common\BATTLETECH-UCU"
@@ -42,13 +48,20 @@ def setting(d, key, raw):
 
 def main():
     rows = list(csv.DictReader(open(os.path.join(ROOT, "data", "weapons.csv"), encoding="utf-8")))
-    out = os.path.join(ROOT, "data", "weapon")
-    shutil.rmtree(out, ignore_errors=True)
-    os.makedirs(out)
+    data = os.path.join(ROOT, "data")
+    for d in os.listdir(data):
+        if os.path.isdir(os.path.join(data, d)) and (d.startswith("weapon") or d.startswith("merges")):
+            shutil.rmtree(os.path.join(data, d))
     shops = {}
     ids = set()
     for r in rows:
-        base = json.load(open(os.path.join(STOCK, f"Weapon_{r['base']}_0-STOCK.json"), encoding="utf-8-sig"))
+        core = os.path.join(STOCK, f"Weapon_{r['base']}_0-STOCK.json")
+        if os.path.exists(core):
+            pack, base = None, json.load(open(core, encoding="utf-8-sig"))
+        else:
+            pack, base = dlc.find(GAME, f"Weapon_{r['base']}_0-STOCK")
+            if base is None:
+                raise FileNotFoundError(f"{r['code']}: no stock weapon {r['base']} in the game or its DLC bundles")
         family = r["base"].split("_")[0]
         wid = f"Weapon_{family}_{r['code']}_0-ARMORY"
         if wid in ids:
@@ -63,19 +76,38 @@ def main():
         tags = [t for t in base["ComponentTags"]["items"] if t != "component_type_stock"]
         tags += ["component_type_variant", "armory"] + (CLAN_TAGS if r["clan"] == "1" else [])
         base["ComponentTags"]["items"] = tags
+        out = os.path.join(data, "weapon" + (f"-{pack}" if pack else ""))
+        os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, wid + ".json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(base, f, indent=2)
         for shop in SHOPS[r["shop"]]:
-            shops.setdefault(shop, []).append({"ID": wid, "Type": "Weapon", "DiscountModifier": 1.0, "Count": 0, "Weight": 1})
+            shops.setdefault((pack, shop), []).append({"ID": wid, "Type": "Weapon", "DiscountModifier": 1.0, "Count": 0, "Weight": 1})
 
-    merges = os.path.join(ROOT, "data", "merges")
-    shutil.rmtree(merges, ignore_errors=True)
-    os.makedirs(merges)
-    for shop, items in sorted(shops.items()):
+    for (pack, shop), items in sorted(shops.items(), key=lambda kv: (kv[0][0] or "", kv[0][1])):
+        merges = os.path.join(data, "merges" + (f"-{pack}" if pack else ""))
+        os.makedirs(merges, exist_ok=True)
         merge = {"TargetID": shop, "Instructions": [{"JSONPath": "Specials", "Action": "ArrayConcat", "Value": items}]}
         with open(os.path.join(merges, shop + ".json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(merge, f, indent=2)
+    write_manifest(sorted({p for p, _ in shops}, key=lambda p: p or ""))
     print(f"{len(rows)} weapons, {len(shops)} shop merges")
+
+
+def write_manifest(packs):
+    """mod.json's Manifest: the core folders, plus each DLC's folders loaded only for players who own that DLC."""
+    path = os.path.join(ROOT, "mod.json")
+    mod = json.load(open(path, encoding="utf-8"), object_pairs_hook=__import__("collections").OrderedDict)
+    manifest = []
+    for pack in packs:
+        suffix = f"-{pack}" if pack else ""
+        for kind, folder in (("WeaponDef", "weapon"), ("AdvancedJSONMerge", "merges")):
+            entry = {"Type": kind, "Path": f"data/{folder}{suffix}"}
+            if pack:
+                entry["RequiredContentPack"] = pack
+            manifest.append(entry)
+    mod["Manifest"] = manifest
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(mod, indent=2) + "\n")
 
 
 if __name__ == "__main__":
