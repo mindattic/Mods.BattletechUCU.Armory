@@ -1,0 +1,442 @@
+[
+ {
+  "family": "Light AC/2, /5",
+  "weapons": [
+   "Light AC/2",
+   "Light AC/5"
+  ],
+  "ammo": [
+   "Light AC/2",
+   "Light AC/5"
+  ],
+  "reuses": null,
+  "phase": 2,
+  "base": "AC/2, AC/5",
+  "note": "Lighter, shorter range; light-AC ammo per tabletop."
+ },
+ {
+  "family": "Burst-fire AC",
+  "weapons": [
+   "Burst AC/2",
+   "Burst AC/5",
+   "Burst AC/10",
+   "Burst AC/20"
+  ],
+  "ammo": [],
+  "reuses": "AC/2-20",
+  "phase": 1,
+  "base": "AC/2-20",
+  "note": "2-3 shots at a share of the damage (ShotsWhenFired)."
+ },
+ {
+  "family": "Rapid-fire AC",
+  "weapons": [
+   "Rapid AC/2",
+   "Rapid AC/5",
+   "Rapid AC/10",
+   "Rapid AC/20"
+  ],
+  "ammo": [],
+  "reuses": "AC/2-20",
+  "phase": 1,
+  "base": "UAC/2-20",
+  "note": "5+ small shots; UAC stream effect."
+ },
+ {
+  "family": "LB-X solid slug",
+  "weapons": [
+   "LB 2-X Slug",
+   "LB 5-X Slug",
+   "LB 10-X Slug",
+   "LB 20-X Slug"
+  ],
+  "ammo": [],
+  "reuses": "LB-X",
+  "phase": 1,
+  "base": "LB 2-20-X",
+  "note": "Single-shot variant now; switching ammo in battle is phase 3."
+ },
+ {
+  "family": "LB-X solid burst",
+  "weapons": [
+   "LB 2-X Burst",
+   "LB 5-X Burst",
+   "LB 10-X Burst",
+   "LB 20-X Burst"
+  ],
+  "ammo": [],
+  "reuses": "LB-X",
+  "phase": 1,
+  "base": "LB 2-20-X",
+  "note": "2-3 solid shots."
+ },
+ {
+  "family": "Light / Heavy MG",
+  "weapons": [
+   "Light MG",
+   "Heavy MG"
+  ],
+  "ammo": [],
+  "reuses": "MG",
+  "phase": 1,
+  "base": "MG",
+  "note": "Range and damage per tabletop."
+ },
+ {
+  "family": "Rifles",
+  "weapons": [
+   "Light Rifle",
+   "Medium Rifle",
+   "Heavy Rifle"
+  ],
+  "ammo": [
+   "Light Rifle",
+   "Medium Rifle",
+   "Heavy Rifle"
+  ],
+  "reuses": null,
+  "phase": 3,
+  "base": "AC/5, AC/10, AC/20",
+  "note": "Reduced damage against heavy armour needs a damage patch."
+ },
+ {
+  "family": "Burst-fire Rifles",
+  "weapons": [
+   "Burst Light Rifle",
+   "Burst Medium Rifle",
+   "Burst Heavy Rifle"
+  ],
+  "ammo": [],
+  "reuses": "Rifle",
+  "phase": 3,
+  "base": "Rifles",
+  "note": "Share the rifle ammo."
+ },
+ {
+  "family": "Clan Gauss",
+  "weapons": [
+   "Clan Gauss Rifle"
+  ],
+  "ammo": [],
+  "reuses": "Gauss",
+  "phase": 1,
+  "base": "Gauss Rifle",
+  "note": "12 t, Clan tags."
+ },
+ {
+  "family": "Clan UAC",
+  "weapons": [
+   "Clan UAC/2",
+   "Clan UAC/5",
+   "Clan UAC/10",
+   "Clan UAC/20"
+  ],
+  "ammo": [],
+  "reuses": "UAC",
+  "phase": 1,
+  "base": "UAC/2-20",
+  "note": "Lighter, longer range."
+ },
+ {
+  "family": "Clan LB-X",
+  "weapons": [
+   "Clan LB 2-X",
+   "Clan LB 5-X",
+   "Clan LB 10-X",
+   "Clan LB 20-X"
+  ],
+  "ammo": [],
+  "reuses": "LB-X",
+  "phase": 1,
+  "base": "LB 2-20-X",
+  "note": "Lighter, longer range."
+ },
+ {
+  "family": "Clan Light / Heavy MG",
+  "weapons": [
+   "Clan Light MG",
+   "Clan Heavy MG"
+  ],
+  "ammo": [],
+  "reuses": "MG",
+  "phase": 1,
+  "base": "MG",
+  "note": "Lighter."
+ },
+ {
+  "family": "Binary Laser",
+  "weapons": [
+   "Binary Laser"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "Large Laser",
+  "note": "9 t, 4 slots, high heat."
+ },
+ {
+  "family": "Short-burst lasers",
+  "weapons": [
+   "SB Small Laser",
+   "SB Medium Laser",
+   "SB Large Laser",
+   "SB ER Large Laser"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "S/M/L, ER L Laser",
+  "note": "3 shots at a third of the damage."
+ },
+ {
+  "family": "Chemical lasers",
+  "weapons": [
+   "Chem Small Laser",
+   "Chem Medium Laser",
+   "Chem Large Laser"
+  ],
+  "ammo": [
+   "Chem Small",
+   "Chem Medium",
+   "Chem Large"
+  ],
+  "reuses": null,
+  "phase": 3,
+  "base": "S/M/L Laser",
+  "note": "Lasers that use ammo: test AmmoCategory on an energy weapon, else a patch."
+ },
+ {
+  "family": "X-Pulse lasers",
+  "weapons": [
+   "X-Pulse Small",
+   "X-Pulse Medium",
+   "X-Pulse Large"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "S/M/L Pulse",
+  "note": "More accuracy, more heat."
+ },
+ {
+  "family": "PPC-X",
+  "weapons": [
+   "PPC-X"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "PPC",
+  "note": "Solaris variant."
+ },
+ {
+  "family": "Clan ER lasers",
+  "weapons": [
+   "Clan ER Small",
+   "Clan ER Medium",
+   "Clan ER Large"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "ER S/M/L Laser",
+  "note": "More damage and range, more heat."
+ },
+ {
+  "family": "Clan pulse lasers",
+  "weapons": [
+   "Clan Small Pulse",
+   "Clan Medium Pulse",
+   "Clan Large Pulse"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "S/M/L Pulse",
+  "note": "Lighter, longer range."
+ },
+ {
+  "family": "Clan heavy lasers",
+  "weapons": [
+   "Clan Heavy Small",
+   "Clan Heavy Medium",
+   "Clan Heavy Large"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "S/M/L Laser",
+  "note": "High damage, accuracy penalty."
+ },
+ {
+  "family": "Clan ER PPC",
+  "weapons": [
+   "Clan ER PPC"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "ER PPC",
+  "note": "6 t, more damage."
+ },
+ {
+  "family": "Clan Flamer",
+  "weapons": [
+   "Clan Flamer"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 1,
+  "base": "Flamer",
+  "note": "0.5 t."
+ },
+ {
+  "family": "Streak SRM",
+  "weapons": [
+   "Streak SRM 2",
+   "Streak SRM 4",
+   "Streak SRM 6"
+  ],
+  "ammo": [
+   "Streak SRM"
+  ],
+  "reuses": null,
+  "phase": 3,
+  "base": "SRM 2/4/6",
+  "note": "All missiles hit or none fire: a hit-roll patch."
+ },
+ {
+  "family": "Streamfire SRM",
+  "weapons": [
+   "Streamfire SRM 2",
+   "Streamfire SRM 4",
+   "Streamfire SRM 6"
+  ],
+  "ammo": [],
+  "reuses": "SRM",
+  "phase": 1,
+  "base": "SRM 2/4/6",
+  "note": "Tighter spread."
+ },
+ {
+  "family": "SRM 4 / 6 Infernos",
+  "weapons": [
+   "SRM 4 Inferno",
+   "SRM 6 Inferno"
+  ],
+  "ammo": [],
+  "reuses": "Inferno",
+  "phase": 1,
+  "base": "SRM Infernos",
+  "note": "Same heat ammo as the 2-tube."
+ },
+ {
+  "family": "MRM",
+  "weapons": [
+   "MRM 10",
+   "MRM 20",
+   "MRM 30",
+   "MRM 40"
+  ],
+  "ammo": [
+   "MRM"
+  ],
+  "reuses": null,
+  "phase": 2,
+  "base": "SRM 6",
+  "note": "Direct-fire cluster, poor accuracy."
+ },
+ {
+  "family": "ATM",
+  "weapons": [
+   "ATM 3",
+   "ATM 6",
+   "ATM 9",
+   "ATM 12"
+  ],
+  "ammo": [
+   "ATM",
+   "ATM ER",
+   "ATM HE"
+  ],
+  "reuses": null,
+  "phase": 3,
+  "base": "SRM / LRM",
+  "note": "Standard ammo as data first; switching ER/HE in battle needs code."
+ },
+ {
+  "family": "Arrow IV",
+  "weapons": [
+   "Arrow IV"
+  ],
+  "ammo": [
+   "Arrow IV"
+  ],
+  "reuses": null,
+  "phase": 2,
+  "base": "Mech Mortar",
+  "note": "Indirect, area damage; TAG guidance later (code)."
+ },
+ {
+  "family": "Clan SRM / LRM",
+  "weapons": [
+   "Clan SRM 2",
+   "Clan SRM 4",
+   "Clan SRM 6",
+   "Clan LRM 5",
+   "Clan LRM 10",
+   "Clan LRM 15",
+   "Clan LRM 20"
+  ],
+  "ammo": [],
+  "reuses": "SRM, LRM",
+  "phase": 1,
+  "base": "SRM / LRM",
+  "note": "Lighter, no LRM minimum range."
+ },
+ {
+  "family": "Clan Streak SRM",
+  "weapons": [
+   "Clan Streak SRM 2",
+   "Clan Streak SRM 4",
+   "Clan Streak SRM 6"
+  ],
+  "ammo": [],
+  "reuses": "Streak SRM",
+  "phase": 3,
+  "base": "Streak SRM",
+  "note": "Shares Streak ammo and its patch."
+ },
+ {
+  "family": "Hot-loaded LRM",
+  "weapons": [
+   "Hot-loaded LRM 5",
+   "Hot-loaded LRM 10",
+   "Hot-loaded LRM 15",
+   "Hot-loaded LRM 20"
+  ],
+  "ammo": [],
+  "reuses": "LRM",
+  "phase": 1,
+  "base": "LRM 5-20",
+  "note": "Rule variant: MinRange 0 (a WeaponDef field), more heat; the ammo-explosion risk when hit comes later (code)."
+ },
+ {
+  "family": "Hand-held melee",
+  "weapons": [
+   "Hatchet",
+   "Sword",
+   "Mace",
+   "Claws",
+   "Axe",
+   "Hammer",
+   "Lance",
+   "Katana"
+  ],
+  "ammo": [],
+  "reuses": null,
+  "phase": 3,
+  "base": "(equipment)",
+  "note": "Raise melee damage (data); own attack and animation need code."
+ }
+]
