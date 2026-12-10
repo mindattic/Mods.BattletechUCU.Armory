@@ -28,5 +28,10 @@
     }
   ],
   "DependsOn": [],
+  "ConflictsWith": [
+    "MechEngineer",
+    "CustomComponents"
+  ],
+  "IgnoreLoadFailure": true,
   "Settings": {}
 }
