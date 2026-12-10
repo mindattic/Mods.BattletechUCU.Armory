@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BattletechUCU Armory: MechWarrior 5 weapons (then equipment, pilots) for BATTLETECH UCU, reusing the game's assets.
+       Built by BattletechUCU Shared's build\Mod.targets; Shared's src\Common (log, settings) is compiled in.
+       Build and install: build.ps1. Needs Shared beside this folder (build.ps1 clones it if missing). -->
+  <PropertyGroup>
+    <ModName>Mods.BattletechUCU.Armory</ModName>
+    <SharedParts></SharedParts>
+    <OldModFolders>Mods.BattletechUCU.MechCommander.Armory</OldModFolders>
+    <SharedRepo Condition="'$(SharedRepo)' == ''">$(MSBuildProjectDirectory)\..\Mods.BattletechUCU.Shared</SharedRepo>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="docs\**" />
+  </ItemGroup>
+  <Import Project="$(SharedRepo)\build\Mod.targets" />
+</Project>
