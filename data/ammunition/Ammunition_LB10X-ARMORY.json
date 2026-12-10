@@ -1,0 +1,18 @@
+{
+  "Description": {
+    "Id": "Ammunition_LB10X-ARMORY",
+    "Name": "LB 10-X Ammo",
+    "Details": "Cluster rounds for an LB 10-X autocannon.",
+    "Icon": null,
+    "Cost": 0,
+    "Rarity": 0,
+    "Purchasable": false
+  },
+  "ammunitionTypeID": "Normal",
+  "Category": "LB10X",
+  "HeatGenerated": 0,
+  "HeatGeneratedModifier": 1,
+  "ArmorDamageModifier": 1,
+  "ISDamageModifier": 1,
+  "CriticalDamageModifier": 1
+}

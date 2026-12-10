@@ -1,0 +1,35 @@
+{
+  "AmmoID": "Ammunition_SRMInferno-ARMORY",
+  "Capacity": 50,
+  "Description": {
+    "Cost": 10000,
+    "Rarity": 0,
+    "Purchasable": true,
+    "Manufacturer": "Generic",
+    "Model": "SRMInferno",
+    "UIName": "SRM Inferno Ammo",
+    "Id": "Ammo_AmmunitionBox_SRMInferno-ARMORY",
+    "Name": "SRM Inferno Ammo",
+    "Details": "Incendiary missiles for SRM Inferno launchers: they set targets burning hot.\n\nEach bin holds 50 rounds and may feed every weapon of its kind. Bins explode when they take a critical hit.",
+    "Icon": "uixSvgIcon_ammoBox_Missile"
+  },
+  "BonusValueA": "",
+  "BonusValueB": "",
+  "ComponentType": "AmmunitionBox",
+  "ComponentSubType": "Ammunition",
+  "PrefabIdentifier": "",
+  "BattleValue": 0,
+  "InventorySize": 1,
+  "Tonnage": 1,
+  "CanExplode": true,
+  "AllowedLocations": "All",
+  "DisallowedLocations": "All",
+  "CriticalComponent": false,
+  "statusEffects": [],
+  "ComponentTags": {
+    "items": [
+      "component_type_stock"
+    ],
+    "tagSetSourceFile": ""
+  }
+}

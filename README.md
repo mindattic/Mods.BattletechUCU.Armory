@@ -10,3 +10,6 @@ Planned mod for **BATTLETECH UCU**, part of the **BattletechUCU** mods: more wea
 - [`docs/weapons.html`](docs/weapons.html): every weapon in BATTLETECH (UCU 2.4.4-5B with Heavy Metal) and MechWarrior 5, which BATTLETECH already has, and how each missing one could be added (data only, or data plus a small patch). It also compares BATTLETECH's numbers with the tabletop rules and gives the recipe for adding and distributing a weapon.
 
 Like every BattletechUCU mod it will work alone and with any combination of the others, and install into its own folder, `BATTLETECH-UCU\Mods\Mods.BattletechUCU.Armory`, built and deployed by `build.ps1` like every BattletechUCU mod. The download will be `dist\Armory.<UCU release>.zip`.
+
+## Ammo
+Every Armory weapon can be loaded. LB-X and SRM Inferno ammo exist in the plain game only with the Heavy Metal DLC, so the Armory ships its own boxes for them (`tools/gen_ammo.py` writes `data/ammunition`, `data/ammunitionBox` and adds them to `shopdef_Ammo_all`). Every shop that sells a weapon also sells its ammo (Shared's ShopAmmo).

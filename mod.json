@@ -9,6 +9,14 @@
   "DLLEntryPoint": "Mods.BattletechUCU.Armory.Main.Init",
   "Manifest": [
     {
+      "Type": "AmmunitionDef",
+      "Path": "data/ammunition"
+    },
+    {
+      "Type": "AmmunitionBoxDef",
+      "Path": "data/ammunitionBox"
+    },
+    {
       "Type": "WeaponDef",
       "Path": "data/weapon"
     },

@@ -1,0 +1,41 @@
+{
+  "TargetID": "shopdef_Ammo_all",
+  "Instructions": [
+    {
+      "JSONPath": "Inventory",
+      "Action": "ArrayConcat",
+      "Value": [
+        {
+          "ID": "Ammo_AmmunitionBox_LB10X-ARMORY",
+          "Type": "AmmunitionBox",
+          "DiscountModifier": 1.0,
+          "Count": 0
+        },
+        {
+          "ID": "Ammo_AmmunitionBox_LB20X-ARMORY",
+          "Type": "AmmunitionBox",
+          "DiscountModifier": 1.0,
+          "Count": 0
+        },
+        {
+          "ID": "Ammo_AmmunitionBox_LB2X-ARMORY",
+          "Type": "AmmunitionBox",
+          "DiscountModifier": 1.0,
+          "Count": 0
+        },
+        {
+          "ID": "Ammo_AmmunitionBox_LB5X-ARMORY",
+          "Type": "AmmunitionBox",
+          "DiscountModifier": 1.0,
+          "Count": 0
+        },
+        {
+          "ID": "Ammo_AmmunitionBox_SRMInferno-ARMORY",
+          "Type": "AmmunitionBox",
+          "DiscountModifier": 1.0,
+          "Count": 0
+        }
+      ]
+    }
+  ]
+}

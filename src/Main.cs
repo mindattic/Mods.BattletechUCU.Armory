@@ -16,6 +16,7 @@ namespace Mods.BattletechUCU.Armory
         public static void Init(string modDirectory, string settingsJson)
         {
             Log.Open(Path.Combine(modDirectory, "Mods.BattletechUCU.Armory.log"));
+            ShopAmmo.Install();
             var a = (AssemblyInformationalVersionAttribute)Attribute.GetCustomAttribute(typeof(Main).Assembly, typeof(AssemblyInformationalVersionAttribute));
             // The weapons are data (data\\weapon, data\\merges in the mod.json Manifest): ModTek loads them, no code runs for them.
             // data\\weapon, plus data\\weapon-<DLC> folders that ModTek loads only for owners of that DLC (RequiredContentPack).

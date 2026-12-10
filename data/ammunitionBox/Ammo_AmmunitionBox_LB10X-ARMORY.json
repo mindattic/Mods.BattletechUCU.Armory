@@ -1,0 +1,35 @@
+{
+  "AmmoID": "Ammunition_LB10X-ARMORY",
+  "Capacity": 8,
+  "Description": {
+    "Cost": 30000,
+    "Rarity": 0,
+    "Purchasable": true,
+    "Manufacturer": "Generic",
+    "Model": "LB10X",
+    "UIName": "LB 10-X Ammo",
+    "Id": "Ammo_AmmunitionBox_LB10X-ARMORY",
+    "Name": "LB 10-X Ammo",
+    "Details": "Cluster rounds for an LB 10-X autocannon.\n\nEach bin holds 8 rounds and may feed every weapon of its kind. Bins explode when they take a critical hit.",
+    "Icon": "uixSvgIcon_ammoBox_Ballistic"
+  },
+  "BonusValueA": "",
+  "BonusValueB": "",
+  "ComponentType": "AmmunitionBox",
+  "ComponentSubType": "Ammunition",
+  "PrefabIdentifier": "",
+  "BattleValue": 0,
+  "InventorySize": 1,
+  "Tonnage": 1,
+  "CanExplode": true,
+  "AllowedLocations": "All",
+  "DisallowedLocations": "All",
+  "CriticalComponent": false,
+  "statusEffects": [],
+  "ComponentTags": {
+    "items": [
+      "component_type_stock"
+    ],
+    "tagSetSourceFile": ""
+  }
+}
