@@ -1,0 +1,63 @@
+{
+  "Category": "Ballistic",
+  "Type": "Autocannon",
+  "WeaponSubType": "AC10",
+  "MinRange": 0,
+  "MaxRange": 450,
+  "RangeSplit": [
+    300,
+    300,
+    450
+  ],
+  "ammoCategoryID": "AC10",
+  "StartingAmmoCapacity": 0,
+  "HeatGenerated": 13,
+  "Damage": 33,
+  "OverheatedDamageMultiplier": 0,
+  "EvasiveDamageMultiplier": 0,
+  "EvasivePipsIgnored": 0,
+  "DamageVariance": 0,
+  "HeatDamage": 0,
+  "AccuracyModifier": 0,
+  "CriticalChanceMultiplier": 1,
+  "AOECapable": false,
+  "IndirectFireCapable": false,
+  "RefireModifier": 2,
+  "ShotsWhenFired": 2,
+  "ProjectilesPerShot": 1,
+  "AttackRecoil": 3,
+  "Instability": 20,
+  "WeaponEffectID": "WeaponEffect-Weapon_AC10_Single",
+  "Description": {
+    "Cost": 180000,
+    "Rarity": 1,
+    "Purchasable": true,
+    "Manufacturer": "Armory",
+    "Model": "Heavy Autocannon",
+    "UIName": "Burst AC/10",
+    "Id": "Weapon_Autocannon_BAC10_0-ARMORY",
+    "Name": "Burst AC/10",
+    "Details": "A two-round burst version of the AC/10.",
+    "Icon": "uixSvgIcon_weapon_Ballistic"
+  },
+  "BonusValueA": "",
+  "BonusValueB": "",
+  "ComponentType": "Weapon",
+  "ComponentSubType": "Weapon",
+  "PrefabIdentifier": "AC10",
+  "BattleValue": 0,
+  "InventorySize": 3,
+  "Tonnage": 12,
+  "AllowedLocations": "All",
+  "DisallowedLocations": "All",
+  "CriticalComponent": false,
+  "statusEffects": [],
+  "ComponentTags": {
+    "items": [
+      "range_long",
+      "component_type_variant",
+      "armory"
+    ],
+    "tagSetSourceFile": ""
+  }
+}

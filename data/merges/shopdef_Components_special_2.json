@@ -1,0 +1,137 @@
+{
+  "TargetID": "shopdef_Components_special_2",
+  "Instructions": [
+    {
+      "JSONPath": "Specials",
+      "Action": "ArrayConcat",
+      "Value": [
+        {
+          "ID": "Weapon_Autocannon_BAC2_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_BAC5_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_BAC10_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Autocannon_BAC20_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_MachineGun_LMG_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_MachineGun_HMG_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Laser_BINARY_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Laser_SBSL_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Laser_SBML_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_Laser_SBLL_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_PPC_PPCX_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_SRM_SFSRM2_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_SRM_SFSRM4_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_SRM_SFSRM6_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_LRM_HLRM5_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_LRM_HLRM10_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_LRM_HLRM15_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        },
+        {
+          "ID": "Weapon_LRM_HLRM20_0-ARMORY",
+          "Type": "Weapon",
+          "DiscountModifier": 1.0,
+          "Count": 0,
+          "Weight": 1
+        }
+      ]
+    }
+  ]
+}

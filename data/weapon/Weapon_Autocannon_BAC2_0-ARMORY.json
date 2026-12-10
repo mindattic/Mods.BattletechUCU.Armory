@@ -1,0 +1,63 @@
+{
+  "Category": "Ballistic",
+  "Type": "Autocannon",
+  "WeaponSubType": "AC2",
+  "MinRange": 120,
+  "MaxRange": 720,
+  "RangeSplit": [
+    480,
+    480,
+    720
+  ],
+  "ammoCategoryID": "AC2",
+  "StartingAmmoCapacity": 0,
+  "HeatGenerated": 5,
+  "Damage": 14,
+  "OverheatedDamageMultiplier": 0,
+  "EvasiveDamageMultiplier": 0,
+  "EvasivePipsIgnored": 0,
+  "DamageVariance": 0,
+  "HeatDamage": 0,
+  "AccuracyModifier": 0,
+  "CriticalChanceMultiplier": 1,
+  "AOECapable": false,
+  "IndirectFireCapable": false,
+  "RefireModifier": 1,
+  "ShotsWhenFired": 2,
+  "ProjectilesPerShot": 3,
+  "AttackRecoil": 1,
+  "Instability": 5,
+  "WeaponEffectID": "WeaponEffect-Weapon_AC2",
+  "Description": {
+    "Cost": 70000,
+    "Rarity": 1,
+    "Purchasable": true,
+    "Manufacturer": "Armory",
+    "Model": "Sniper Autocannon",
+    "UIName": "Burst AC/2",
+    "Id": "Weapon_Autocannon_BAC2_0-ARMORY",
+    "Name": "Burst AC/2",
+    "Details": "A two-round burst version of the AC/2: more damage a turn for a little more heat.",
+    "Icon": "uixSvgIcon_weapon_Ballistic"
+  },
+  "BonusValueA": "",
+  "BonusValueB": "",
+  "ComponentType": "Weapon",
+  "ComponentSubType": "Weapon",
+  "PrefabIdentifier": "AC2",
+  "BattleValue": 0,
+  "InventorySize": 1,
+  "Tonnage": 6,
+  "AllowedLocations": "All",
+  "DisallowedLocations": "All",
+  "CriticalComponent": false,
+  "statusEffects": [],
+  "ComponentTags": {
+    "items": [
+      "range_extreme",
+      "component_type_variant",
+      "armory"
+    ],
+    "tagSetSourceFile": ""
+  }
+}

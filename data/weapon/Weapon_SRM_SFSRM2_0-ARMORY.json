@@ -1,0 +1,63 @@
+{
+  "Category": "Missile",
+  "Type": "SRM",
+  "WeaponSubType": "SRM2",
+  "MinRange": 0,
+  "MaxRange": 270,
+  "RangeSplit": [
+    180,
+    180,
+    270
+  ],
+  "ammoCategoryID": "SRM",
+  "StartingAmmoCapacity": 0,
+  "HeatGenerated": 4,
+  "Damage": 8,
+  "OverheatedDamageMultiplier": 0,
+  "EvasiveDamageMultiplier": 0,
+  "EvasivePipsIgnored": 0,
+  "DamageVariance": 0,
+  "HeatDamage": 0,
+  "AccuracyModifier": -1,
+  "CriticalChanceMultiplier": 1,
+  "AOECapable": false,
+  "IndirectFireCapable": false,
+  "RefireModifier": 0,
+  "ShotsWhenFired": 2,
+  "ProjectilesPerShot": 1,
+  "AttackRecoil": 1,
+  "Instability": 3,
+  "WeaponEffectID": "WeaponEffect-Weapon_SRM2",
+  "Description": {
+    "Cost": 35000,
+    "Rarity": 1,
+    "Purchasable": true,
+    "Manufacturer": "Armory",
+    "Model": "Short-Range Missile Launcher",
+    "UIName": "Streamfire SRM 2",
+    "Id": "Weapon_SRM_SFSRM2_0-ARMORY",
+    "Name": "Streamfire SRM 2",
+    "Details": "A Streamfire SRM rack: a tighter salvo for a little more money.",
+    "Icon": "uixSvgIcon_weapon_Missile"
+  },
+  "BonusValueA": "",
+  "BonusValueB": "",
+  "ComponentType": "Weapon",
+  "ComponentSubType": "Weapon",
+  "PrefabIdentifier": "srm2",
+  "BattleValue": 0,
+  "InventorySize": 1,
+  "Tonnage": 1,
+  "AllowedLocations": "All",
+  "DisallowedLocations": "All",
+  "CriticalComponent": false,
+  "statusEffects": [],
+  "ComponentTags": {
+    "items": [
+      "range_standard",
+      "component_type_variant",
+      "armory"
+    ],
+    "tagSetSourceFile": ""
+  }
+}

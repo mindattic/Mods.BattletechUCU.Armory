@@ -10,13 +10,26 @@
 
 Files: 99 WeaponDefs, 14 AmmunitionDefs and 14 AmmunitionBoxDefs, 127 JSON files in all, for the stock (no "+") version of each. The "+", "++" and "+++" manufacturer variants, as stock weapons have, come later from the same table.
 
+## Status
+**Phase 1 is in (2026-12-10): 47 weapons.** They are every phase 1 weapon whose base weapon is in the core game's data:
+- burst and rapid ACs;
+- light and heavy MGs;
+- Binary, short-burst and X-Pulse lasers;
+- PPC-X;
+- Streamfire SRMs;
+- hot-loaded LRMs;
+- Clan ER, pulse and heavy lasers;
+- the Clan ER PPC, Gauss, MGs, flamer, SRMs and LRMs.
+
+All 47 are sold through the game's high-tech stores (`shopdef_Components_special_1-3`; Clan and experimental tech only in `_3`). The remaining 18 phase 1 weapons are the Clan UAC and LB-X families and the LB-X slug/burst and SRM Inferno variants. They clone Heavy Metal and Flashpoint DLC weapons, whose data is in DLC asset bundles, and come next.
+
 ## How each weapon is made
 1. **One table, many files.** `data/weapons.csv` gives each weapon:
    - its base (the stock weapon cloned);
    - its tabletop damage, heat, ranges (hexes), tonnage and slots;
    - its tags (Clan, era, faction).
 
-   `tools/gen.py` writes the WeaponDef, AmmunitionDef and AmmunitionBoxDef JSON into `data/` and lists them in mod.json's ModTek Manifest. The generated JSON is committed; the table is the source.
+   `tools/gen.py` writes the WeaponDef JSON into `data/weapon/` and the shop merges (ModTek AdvancedJSONMerge, ArrayConcat on a shop's Specials) into `data/merges/`. mod.json's Manifest loads both, and Shared's build ships `data\**` in the zip. The generated JSON is committed; the table is the source.
 2. **Conversion** (from the survey; BATTLETECH's own numbers):
    - Ranges: hexes × 30 m. Minimum range kept. RangeSplit is [short, medium, long].
    - Damage: about tabletop × 5. Cluster weapons count per missile or pellet: SRM 2 → 8 a missile, LRM 1 → 4.

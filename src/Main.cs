@@ -17,7 +17,9 @@ namespace Mods.BattletechUCU.Armory
         {
             Log.Open(Path.Combine(modDirectory, "Mods.BattletechUCU.Armory.log"));
             var a = (AssemblyInformationalVersionAttribute)Attribute.GetCustomAttribute(typeof(Main).Assembly, typeof(AssemblyInformationalVersionAttribute));
-            Log.Info("Mods.BattletechUCU.Armory loaded v" + (a?.InformationalVersion ?? "?") + ": no weapons yet (planned, see docs\\weapons.html)");
+            // The weapons are data (data\\weapon, data\\merges in the mod.json Manifest): ModTek loads them, no code runs for them.
+            int weapons = Directory.Exists(Path.Combine(modDirectory, "data", "weapon")) ? Directory.GetFiles(Path.Combine(modDirectory, "data", "weapon"), "*.json").Length : 0;
+            Log.Info("Mods.BattletechUCU.Armory loaded v" + (a?.InformationalVersion ?? "?") + ": " + weapons + " weapons in the shops (data\\weapon; plan: docs\\plan.md)");
         }
     }
 }

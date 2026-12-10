@@ -1,5 +1,7 @@
 # BattletechUCU Armory
 
+**Now in the game:** 47 new weapons (phase 1). Each is cloned from a stock weapon with new stats, generated from `data/weapons.csv` by `tools/gen.py` and sold in the game's high-tech stores. Edit the table, run `python tools/gen.py`, then build.
+
 Planned mod for **BATTLETECH UCU**, part of the **BattletechUCU** mods: more weapons and equipment from MechWarrior 5 (Mercenaries and Clans), added by reusing BATTLETECH's own models, effects and sounds, and spread through shops, salvage and enemy loadouts in both Campaign and Career.
 
 **Status: research, for later review.** Current work is on BattletechUCU CampaignCoop, CareerCoop and BattleLog. The mod builds and installs already (it adds nothing yet), with the same shared build and nightly UCU watch as the others ([BattletechUCU Shared](https://github.com/mindattic/Mods.BattletechUCU.Shared)).
