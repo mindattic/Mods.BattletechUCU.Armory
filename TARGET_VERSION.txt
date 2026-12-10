@@ -1,2 +1,2 @@
-2.4.4-5B
+2.4.5-5B
 # The UCU release this mod is built and checked for. The nightly UCU watch (BattletechUCU Shared, tools\ucu-watch.ps1) moves it.
