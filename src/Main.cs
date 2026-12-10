@@ -22,8 +22,8 @@ namespace Mods.BattletechUCU.Armory
             string data = Path.Combine(modDirectory, "data");
             int weapons = Directory.Exists(data) ? Directory.GetDirectories(data, "weapon*").Sum(d => Directory.GetFiles(d, "*.json").Length) : 0;
             ModNews.Add("Armory", "ARMORY v" + (a?.InformationalVersion ?? "?"),
-                weapons + " new weapons from MechWarrior 5, built on the game's own (Clan lasers, PPCs, autocannons and missiles, LB-X slugs,"
-                + " burst and rapid autocannons, hot-loaded LRMs and more).\n"
+                weapons + " new weapons, built on the game's own: tabletop BattleTech's (Clan lasers, PPCs, autocannons and missiles, Light and Heavy PPCs,"
+                + " rotary ACs, hot-loaded LRMs and more) and MechWarrior 5's (burst-fire ACs, short-burst lasers, Stream SRMs).\n"
                 + "\u2022 Buy them in the high-tech stores; Clan and experimental ones only on the best-equipped worlds.\n"
                 + "\u2022 Those built on Heavy Metal weapons appear only if you own Heavy Metal.");
             Log.Info("Mods.BattletechUCU.Armory loaded v" + (a?.InformationalVersion ?? "?") + ": " + weapons + " weapons in the shops, DLC ones included (data\\weapon*; plan: docs\\plan.md)");

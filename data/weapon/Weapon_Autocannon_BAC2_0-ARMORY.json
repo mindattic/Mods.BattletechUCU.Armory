@@ -37,7 +37,7 @@
     "UIName": "Burst AC/2",
     "Id": "Weapon_Autocannon_BAC2_0-ARMORY",
     "Name": "Burst AC/2",
-    "Details": "A two-round burst version of the AC/2: more damage a turn for a little more heat.",
+    "Details": "A two-round burst version of the AC/2: more damage a turn for a little more heat. (From MechWarrior 5.)",
     "Icon": "uixSvgIcon_weapon_Ballistic"
   },
   "BonusValueA": "",
@@ -56,7 +56,8 @@
     "items": [
       "range_extreme",
       "component_type_variant",
-      "armory"
+      "armory",
+      "armory_lore_mw5"
     ],
     "tagSetSourceFile": ""
   }

@@ -71,10 +71,15 @@ def main():
             k, v = pair.split("=", 1)
             setting(base, k.strip(), v.strip())
         desc = base["Description"]
-        desc.update(Id=wid, Name=r["ui"], UIName=r["ui"], Details=r["details"], Manufacturer="Armory",
+        # Lore source (tabletop BattleTech or MechWarrior 5), checked against Sarna; said in the description and a tag.
+        lore = r["lore"]
+        if lore not in ("tabletop", "MechWarrior 5"):
+            raise ValueError(f"{r['code']}: lore must be 'tabletop' or 'MechWarrior 5'")
+        details = r["details"] + ("" if lore == "tabletop" else " (From MechWarrior 5.)")
+        desc.update(Id=wid, Name=r["ui"], UIName=r["ui"], Details=details, Manufacturer="Armory",
                     Purchasable=True, Rarity=1 if r["shop"] == "special" else 2)
         tags = [t for t in base["ComponentTags"]["items"] if t != "component_type_stock"]
-        tags += ["component_type_variant", "armory"] + (CLAN_TAGS if r["clan"] == "1" else [])
+        tags += ["component_type_variant", "armory", "armory_lore_" + ("tabletop" if lore == "tabletop" else "mw5")] + (CLAN_TAGS if r["clan"] == "1" else [])
         base["ComponentTags"]["items"] = tags
         out = os.path.join(data, "weapon" + (f"-{pack}" if pack else ""))
         os.makedirs(out, exist_ok=True)

@@ -37,7 +37,7 @@
     "UIName": "Burst AC/5",
     "Id": "Weapon_Autocannon_BAC5_0-ARMORY",
     "Name": "Burst AC/5",
-    "Details": "A two-round burst version of the AC/5.",
+    "Details": "A two-round burst version of the AC/5. (From MechWarrior 5.)",
     "Icon": "uixSvgIcon_weapon_Ballistic"
   },
   "BonusValueA": "",
@@ -56,7 +56,8 @@
     "items": [
       "range_very-long",
       "component_type_variant",
-      "armory"
+      "armory",
+      "armory_lore_mw5"
     ],
     "tagSetSourceFile": ""
   }

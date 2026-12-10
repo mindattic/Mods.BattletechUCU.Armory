@@ -2,7 +2,7 @@
   "Category": "Energy",
   "Type": "PPC",
   "WeaponSubType": "PPC",
-  "MinRange": 90,
+  "MinRange": 0,
   "MaxRange": 540,
   "RangeSplit": [
     360,
@@ -11,8 +11,8 @@
   ],
   "ammoCategoryID": "NotSet",
   "StartingAmmoCapacity": 0,
-  "HeatGenerated": 40,
-  "Damage": 55,
+  "HeatGenerated": 18,
+  "Damage": 25,
   "OverheatedDamageMultiplier": 0,
   "EvasiveDamageMultiplier": 0,
   "EvasivePipsIgnored": 0,
@@ -26,18 +26,18 @@
   "ShotsWhenFired": 1,
   "ProjectilesPerShot": 1,
   "AttackRecoil": 3,
-  "Instability": 25,
+  "Instability": 10,
   "WeaponEffectID": "WeaponEffect-Weapon_PPC",
   "Description": {
-    "Cost": 400000,
+    "Cost": 250000,
     "Rarity": 1,
     "Purchasable": true,
     "Manufacturer": "Armory",
     "Model": "Particle Projector Cannon",
-    "UIName": "PPC-X",
-    "Id": "Weapon_PPC_PPCX_0-ARMORY",
-    "Name": "PPC-X",
-    "Details": "A Solaris-tuned PPC: more damage and more kick for more heat.",
+    "UIName": "Light PPC",
+    "Id": "Weapon_PPC_LPPC_0-ARMORY",
+    "Name": "Light PPC",
+    "Details": "A lighter PPC (3060s): half the punch for half the heat, and no minimum range.",
     "Icon": "uixSvgIcon_weapon_Energy"
   },
   "BonusValueA": "",
@@ -46,8 +46,8 @@
   "ComponentSubType": "Weapon",
   "PrefabIdentifier": "PPC",
   "BattleValue": 0,
-  "InventorySize": 3,
-  "Tonnage": 7,
+  "InventorySize": 2,
+  "Tonnage": 3,
   "AllowedLocations": "All",
   "DisallowedLocations": "All",
   "CriticalComponent": false,
@@ -108,7 +108,8 @@
     "items": [
       "range_very-long",
       "component_type_variant",
-      "armory"
+      "armory",
+      "armory_lore_tabletop"
     ],
     "tagSetSourceFile": ""
   }

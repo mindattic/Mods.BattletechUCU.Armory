@@ -37,7 +37,7 @@
     "UIName": "SB Large Laser",
     "Id": "Weapon_Laser_SBLL_0-ARMORY",
     "Name": "SB Large Laser",
-    "Details": "A short-burst large laser: three quick pulses.",
+    "Details": "A short-burst large laser: three quick pulses. (From MechWarrior 5.)",
     "Icon": "uixSvgIcon_weapon_Energy"
   },
   "BonusValueA": "",
@@ -56,7 +56,8 @@
     "items": [
       "range_long",
       "component_type_variant",
-      "armory"
+      "armory",
+      "armory_lore_mw5"
     ],
     "tagSetSourceFile": ""
   }

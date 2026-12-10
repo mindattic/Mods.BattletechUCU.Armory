@@ -11,24 +11,27 @@
 Files: 99 WeaponDefs, 14 AmmunitionDefs and 14 AmmunitionBoxDefs, 127 JSON files in all, for the stock (no "+") version of each. The "+", "++" and "+++" manufacturer variants, as stock weapons have, come later from the same table.
 
 ## Status
-**Phase 1 is in (2026-12-10): all 65 weapons.**
-- **Core game (47):**
-  - burst and rapid ACs;
+**Phase 1 is in: 64 weapons (lore pass, 2026-12-10).**
+- **49 are tabletop BattleTech:**
+  - Light and Heavy PPC;
+  - Rotary AC/2 and /5;
   - light and heavy MGs;
-  - Binary, short-burst and X-Pulse lasers;
-  - PPC-X;
-  - Streamfire SRMs;
-  - hot-loaded LRMs;
-  - Clan ER, pulse and heavy lasers;
-  - the Clan ER PPC, Gauss, MGs, flamer, SRMs and LRMs.
-- **Built on Heavy Metal DLC weapons (18):**
-  - LB-X slug and burst variants;
-  - Clan UACs and LB-Xs;
-  - SRM 4/6 Infernos.
+  - Binary laser;
+  - X-Pulse lasers;
+  - the Clan ER, pulse and heavy lasers, ER PPC, Gauss, UACs, LB-Xs, SRMs, LRMs, MGs and flamer;
+  - hot-loaded LRMs, LB-X slug ammo, SRM 4/6 Infernos.
+- **15 are MechWarrior 5 weapons:** burst-fire ACs, short-burst lasers, Stream SRMs and LB-X burst. Their descriptions say "(From MechWarrior 5.)".
 
-  Their stock weapons are read from the DLC's asset bundle (`tools/dlc.py`). They load only for players who own Heavy Metal: mod.json gives their folders `"RequiredContentPack": "heavymetal"`.
+Each row's `lore` column records the source (checked against Sarna). Dropped in the lore pass:
+- PPC-X: a fan mod's, not canon.
+- Rotary AC/10 and /20: tabletop has only the RAC/2 and /5.
 
-All 65 are sold through the game's high-tech stores (`shopdef_Components_special_1-3`; Clan and experimental tech only in `_3`). Phase 2 (new ammo: MRM, Arrow IV, light ACs) is next.
+18 weapons are built on Heavy Metal DLC weapons and load only for its owners (`RequiredContentPack`).
+
+**Not yet done:**
+- **Fired in battle:** in particular the multi-shot lasers and ACs, whose effects were made for one shot.
+- **Balance:** the numbers have had no balance pass.
+- **Look:** every weapon still looks exactly like the weapon it is built on. A per-family tint and better-fitting effects (multi-bolt PPCs) are next, then range-based spread (code).
 
 ## How each weapon is made
 1. **One table, many files.** `data/weapons.csv` gives each weapon:

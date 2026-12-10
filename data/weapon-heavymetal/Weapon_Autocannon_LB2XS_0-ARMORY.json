@@ -59,7 +59,8 @@
       "component_type_lostech",
       "BLACKLISTED",
       "component_type_variant",
-      "armory"
+      "armory",
+      "armory_lore_tabletop"
     ],
     "tagSetSourceFile": ""
   }
