@@ -1,15 +1,19 @@
 # BattletechUCU Armory
 
-**Now in the game:** 64 new weapons, all of phase 1: 49 from tabletop BattleTech, 15 from MechWarrior 5 (said in their descriptions). 18 need the Heavy Metal DLC and load only for its owners.
+**64 new weapons** for **BATTLETECH UCU**: 49 from tabletop BattleTech and 15 from MechWarrior 5 (each says so in its description). They reuse BATTLETECH's own models, effects and sounds, and are sold in stores in Campaign and Career **in addition to** the usual stock, never instead of it. 18 build on Heavy Metal's weapons and load only for its owners; the other 46 work in the plain game.
 
-Planned mod for **BATTLETECH UCU**, part of the **BattletechUCU** mods: more weapons and equipment from MechWarrior 5 (Mercenaries and Clans), added by reusing BATTLETECH's own models, effects and sounds, and spread through shops, salvage and enemy loadouts in both Campaign and Career.
+Part of the **BattletechUCU** mods: works alone and with any combination of the others. Built with [BattletechUCU Shared](https://github.com/mindattic/Mods.BattletechUCU.Shared) (the shared build and the nightly UCU watch).
 
-**Status: research, for later review.** Current work is on BattletechUCU CampaignCoop, CareerCoop and BattleLog. The mod builds and installs already (it adds nothing yet), with the same shared build and nightly UCU watch as the others ([BattletechUCU Shared](https://github.com/mindattic/Mods.BattletechUCU.Shared)).
-
-- [`docs/plan.md`](docs/plan.md): the plan, with 99 new weapons in 32 families and 14 new ammo types in three phases (data only, data plus new ammo, code), how each weapon is generated from one table, and how it reaches Campaign and Career.
-- [`docs/weapons.html`](docs/weapons.html): every weapon in BATTLETECH (UCU 2.4.4-5B with Heavy Metal) and MechWarrior 5, which BATTLETECH already has, and how each missing one could be added (data only, or data plus a small patch). It also compares BATTLETECH's numbers with the tabletop rules and gives the recipe for adding and distributing a weapon.
-
-Like every BattletechUCU mod it will work alone and with any combination of the others, and install into its own folder, `BATTLETECH-UCU\Mods\Mods.BattletechUCU.Armory`, built and deployed by `build.ps1` like every BattletechUCU mod. The download will be `dist\Armory.<UCU release>.zip`.
+## Install
+Unzip `dist/Armory.2.4.5-5B.zip` into `BATTLETECH-UCU\Mods\` (folder `Mods.BattletechUCU.Armory`), or run `build.ps1`. Requires BATTLETECH UCU 2.4.5-5B with Mod support. In co-op, every player needs it.
 
 ## Ammo
-Every Armory weapon can be loaded. LB-X and SRM Inferno ammo exist in the plain game only with the Heavy Metal DLC, so the Armory ships its own boxes for them (`tools/gen_ammo.py` writes `data/ammunition`, `data/ammunitionBox` and adds them to `shopdef_Ammo_all`). Every shop that sells a weapon also sells its ammo (Shared's ShopAmmo).
+Every Armory weapon can be loaded, and every shop that sells a weapon also sells its ammo (Shared's ShopAmmo). LB-X and SRM Inferno ammo exist in the plain game only with Heavy Metal, so the Armory ships **5 ammo types** of its own: LB 2-X, LB 5-X, LB 10-X, LB 20-X and SRM Inferno (`tools/gen_ammo.py` writes `data/ammunition`, `data/ammunitionBox` and adds them to `shopdef_Ammo_all`). Flamers use internal ammo.
+
+## Docs
+- [`docs/plan.md`](docs/plan.md): the plan, with 99 weapons in 32 families in three phases (data only, data plus new ammo, code); phase 1 is what ships.
+- [`docs/weapons.html`](docs/weapons.html): every weapon in BATTLETECH (with Heavy Metal) and MechWarrior 5, which BATTLETECH already has, how each missing one could be added, and BATTLETECH's numbers against the tabletop rules.
+
+## NexusMods
+
+The NexusMods page is in [`nexus/`](nexus/): `summary.txt` (the short summary) and `description.bbcode` (the page). Requirement: BATTLETECH UCU 2.4.5-5B with Mod support.
