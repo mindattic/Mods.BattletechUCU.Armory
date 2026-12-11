@@ -5,7 +5,7 @@
 Part of the **BattletechUCU** mods: works alone and with any combination of the others. Built with [BattletechUCU Shared](https://github.com/mindattic/Mods.BattletechUCU.Shared) (the shared build and the nightly UCU watch).
 
 ## Install
-Unzip `dist/Armory.2.4.5-5B.zip` into `BATTLETECH-UCU\Mods\` (folder `Mods.BattletechUCU.Armory`), or run `build.ps1`. Requires BATTLETECH UCU 2.4.5-5B with Mod support. In co-op, every player needs it.
+Unzip `dist/Armory.2.4.6-5B.zip` into `BATTLETECH-UCU\Mods\` (folder `Mods.BattletechUCU.Armory`), or run `build.ps1`. Requires BATTLETECH UCU 2.4.6-5B with Mod support. In co-op, every player needs it.
 
 ## Ammo
 Every Armory weapon can be loaded, and every shop that sells a weapon also sells its ammo (Shared's ShopAmmo). LB-X and SRM Inferno ammo exist in the plain game only with Heavy Metal, so the Armory ships **5 ammo types** of its own: LB 2-X, LB 5-X, LB 10-X, LB 20-X and SRM Inferno (`tools/gen_ammo.py` writes `data/ammunition`, `data/ammunitionBox` and adds them to `shopdef_Ammo_all`). Flamers use internal ammo.
@@ -16,4 +16,4 @@ Every Armory weapon can be loaded, and every shop that sells a weapon also sells
 
 ## NexusMods
 
-The NexusMods page is in [`nexus/`](nexus/): `summary.txt` (the short summary) and `description.bbcode` (the page). Requirement: BATTLETECH UCU 2.4.5-5B with Mod support.
+The NexusMods page is in [`nexus/`](nexus/): `summary.txt` (the short summary) and `description.bbcode` (the page). Requirement: BATTLETECH UCU 2.4.6-5B with Mod support.
