@@ -1,6 +1,30 @@
 # Plan: the 18 Heavy Metal weapons only for its owners (MAT-T643)
 
-Written 2026-12-10 for another CLI to carry out. Nothing here has been done yet.
+Written 2026-12-10 for another CLI to carry out.
+
+## Findings (2026-12-10, read before the steps below): the premise is wrong, no patch written
+Read from ModTek 4.5.2 (the one UCU installs) and UCU 2.4.5-5B, decompiled into a scratch folder, not the repo:
+- **ModTek does honour `RequiredContentPack` for the 18 WeaponDefs.** `ModsManifest.AddEntryToBTRL` →
+  `TrackModEntryOwnershipIfApplicable` → `BetterCPI.TrackModEntry` maps each id to `heavymetal`. ModTek's prefix on
+  `ContentPackIndex.IsResourceOwned` returns `BetterCPI.IsResourceOwned`, which says false for them when Heavy Metal
+  isn't owned. Its `TypedManifest` filters `EntryByID`/`AllEntriesOfResource` with it, and `BetterCPI.PatchMDD` writes
+  them into the MDD's ContentPackItem table. ModTek.log shows `Add: Weapon_Autocannon_LB2XS_0-ARMORY (WeaponDef
+  RequiredContentPack=heavymetal)`. Step 2 (map the ids into `resourceMap`) would only repeat what ModTek already does.
+- **It ignores the field only for merges**: ModTek.log prints `Specified RequiredContentPack is being ignored.` for the
+  3 `data/merges-heavymetal` files. Harmless: shop rolls go through `ItemCollectionResultGenerator.GenerateItemCollection`,
+  which drops any entry whose `EntryByID(..., filterByOwnership: true)` is null.
+- **Bigger, separate finding: `ShopDef.Specials` is dead data in UCU 2.4.5.** In the whole Assembly-CSharp, only
+  `DataManager` loads ShopDefs; nothing reads `Specials`, and no game data names `shopdef_Components_special_*`. Shops
+  are built only from `StarSystemDef.SystemShopItems`/`FactionShopItems`/`BlackMarketShopItems` (ItemCollectionDefs).
+  If that holds in the game, all 6 of Armory's shop merges (`data/merges*`) put no weapon in any shop, for owners
+  and non-owners alike. That's its own ticket, not this one.
+
+What's left of this plan: step 1 in the game (the 18 should vanish under the switch, through ModTek, with no Armory
+code), then step 5. Steps 2 to 4 are not needed unless step 1 shows an Armory Heavy Metal weapon to a non-owner.
+Co-op (step 6): UCU lends packs to a guest with `ContentPackIndex.LendContentPacks` (sets `Owned` = true for the
+session), but ModTek's `BetterCPI` copies the owned packs only in `TryFinalizeDataLoad` (start-up) and nothing in
+ModTek refreshes it, so ModTek probably never sees a lent pack. That would hide *all* Heavy Metal content from a guest,
+the game's own included, not only Armory's: a ModTek/UCU co-op issue, not an Armory one. Check it in the game.
 
 ## The problem
 The README and the Nexus page say 18 Armory weapons "build on Heavy Metal's weapons and load only for its owners". That isn't true today:
