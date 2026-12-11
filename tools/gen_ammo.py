@@ -1,4 +1,4 @@
-"""Armory ammo: every ammo type an Armory weapon fires that the plain game sells no box for.
+"""The Weapons mod's ammo: every ammo type one of its weapons fires that the plain game sells no box for.
 
 The game defines the LB-X and SRM Inferno ammo categories, but their boxes come only with the Heavy Metal DLC, and
 ModTek ignores RequiredContentPack. Without this, an LB-X or Inferno weapon could be bought with no way to load it.
@@ -54,7 +54,7 @@ def main():
     missing = [c for c in need if c.upper() not in {h.upper() for h in have}]
     unknown = [c for c in missing if c not in AMMO]
     if unknown:
-        raise SystemExit("Armory weapons fire ammo nobody sells and gen_ammo.py has no recipe for: " + ", ".join(unknown))
+        raise SystemExit("the Weapons mod's weapons fire ammo nobody sells and gen_ammo.py has no recipe for: " + ", ".join(unknown))
 
     for sub in ("ammunition", "ammunitionBox"):
         os.makedirs(os.path.join(DATA, sub), exist_ok=True)
@@ -85,7 +85,7 @@ def main():
     merge = {"TargetID": "shopdef_Ammo_all", "Instructions": [{"JSONPath": "Inventory", "Action": "ArrayConcat", "Value": shop}]}
     with open(os.path.join(DATA, "merges", "shopdef_Ammo_all.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(merge, f, indent=2)
-    print("Armory weapons fire: " + ", ".join(need))
+    print("The Weapons mod's weapons fire: " + ", ".join(need))
     print("Boxes added (always in stock): " + (", ".join(missing) or "none needed"))
 
 

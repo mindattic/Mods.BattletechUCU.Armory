@@ -1,12 +1,12 @@
 {
-  "Name": "Mods.BattletechUCU.Armory",
+  "Name": "Mods.BattletechUCU.Weapons",
   "Enabled": true,
   "Version": "2.4.6-5B",
-  "Description": "BattletechUCU Armory for BATTLETECH UCU: MechWarrior 5 weapons, made from the game's own models, effects and sounds, sold in the game's shops in Campaign and Career. Phase 1: 47 weapons (burst and rapid autocannons, light and heavy MGs, binary, short-burst and X-pulse lasers, PPC-X, Streamfire SRMs, hot-loaded LRMs, and Clan lasers, PPC, Gauss, MGs, flamer, SRMs and LRMs). Works alone or with any other BattletechUCU mod.",
+  "Description": "BattletechUCU Weapons for BATTLETECH UCU: MechWarrior 5 weapons, made from the game's own models, effects and sounds, sold in the game's shops in Campaign and Career. Phase 1: 47 weapons (burst and rapid autocannons, light and heavy MGs, binary, short-burst and X-pulse lasers, PPC-X, Streamfire SRMs, hot-loaded LRMs, and Clan lasers, PPC, Gauss, MGs, flamer, SRMs and LRMs). Works alone or with any other BattletechUCU mod.",
   "Author": "mindattic",
-  "Website": "https://github.com/mindattic/Mods.BattletechUCU.Armory",
-  "DLL": "Mods.BattletechUCU.Armory.dll",
-  "DLLEntryPoint": "Mods.BattletechUCU.Armory.Main.Init",
+  "Website": "https://github.com/mindattic/Mods.BattletechUCU.Weapons",
+  "DLL": "Mods.BattletechUCU.Weapons.dll",
+  "DLLEntryPoint": "Mods.BattletechUCU.Weapons.Main.Init",
   "Manifest": [
     {
       "Type": "AmmunitionDef",

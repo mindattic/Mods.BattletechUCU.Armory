@@ -1,3 +1,3 @@
 @echo off
-rem Double-click to build Mods.BattletechUCU.Armory and install it into UCU.
+rem Double-click to build Mods.BattletechUCU.Weapons and install it into UCU.
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0build.ps1" %*

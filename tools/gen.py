@@ -1,4 +1,4 @@
-"""Writes Armory's game data from one table, data/weapons.csv.
+"""Writes the Weapons mod's game data from one table, data/weapons.csv.
 
 Each row clones a stock weapon from the installed game (its model, effect, sound, Type and WeaponSubType, so hit rolls
 and the AI treat it like the weapon it is built on) and changes the fields in its "set" column. Output, committed:

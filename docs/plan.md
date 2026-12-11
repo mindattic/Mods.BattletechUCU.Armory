@@ -1,4 +1,4 @@
-# Armory plan: new weapons and ammo
+# Weapons plan: new weapons and ammo
 
 **99 new weapons in 32 families, and 14 new ammo types.** They cover every MechWarrior 5 (Mercenaries and Clans) weapon that BATTLETECH lacks (survey: `weapons.html`). Each weapon is cloned from the nearest stock weapon, so it reuses its model, effect and sound. The numbers come from the tabletop through BATTLETECH's own scale.
 
@@ -67,7 +67,7 @@ Many weapons need no new art at all. A stock weapon gets a new rule by changing 
 That makes each variant a phase 1 row in the table. Rules the data can't express, like hot-loaded ammo exploding when the launcher is hit, become a small phase 3 patch keyed to that weapon's ID. More variants are added as more rows, the same way.
 
 ## Code (phase 3)
-Each patch below is deterministic and applies only to Armory's own weapon IDs:
+Each patch below is deterministic and applies only to the Weapons mod's own weapon IDs:
 - **Streak SRM:** if the first missile would miss, nothing fires and no ammo is spent; otherwise every missile hits.
 - **ATM / LB-X / chemical lasers:** a fire mode or ammo switch in battle (ER / HE, slug / cluster). Until then, one fixed-ammo weapon each.
 - **Rifles:** reduced damage against heavy armour.
@@ -112,4 +112,4 @@ Each patch below is deterministic and applies only to Armory's own weapon IDs:
 Data for this page: `plan.json` (one record per family).
 
 ## Packs
-Big packs (BTA, BEX:T) replace the item schema with CustomComponents and MechEngineer. Armory targets vanilla UCU first; per-pack data is a later decision (see Shared `docs/launcher-and-modpacks.md`).
+Big packs (BTA, BEX:T) replace the item schema with CustomComponents and MechEngineer. The Weapons mod targets vanilla UCU first; per-pack data is a later decision (see Shared `docs/launcher-and-modpacks.md`).
