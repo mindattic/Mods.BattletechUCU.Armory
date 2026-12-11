@@ -19,7 +19,12 @@ Read from ModTek 4.5.2 (the one UCU installs) and UCU 2.4.5-5B, decompiled into 
   If that holds in the game, all 6 of Armory's shop merges (`data/merges*`) put no weapon in any shop, for owners
   and non-owners alike. That's its own ticket, not this one.
 
-What's left of this plan: step 1 in the game (the 18 should vanish under the switch, through ModTek, with no Armory
+**Verified in the game 2026-12-11** with `src/HeavyMetalCheck.cs`, which logs the game's own ownership answer for
+the 18 once the DLC check is done. With `BTU6_DENY_CONTENT_PACKS=heavymetal`: `Heavy Metal not owned: 0 of 18 Armory
+Heavy Metal weapons available` (ModTek.log: owned packs flashpoint, urbanwarfare). Without it: `Heavy Metal owned: 18 of
+18`. 0 errors in the Armory log and ModTek.log both times. Store contents themselves wait on MAT-T648.
+
+What was left of this plan before that check: step 1 in the game (the 18 should vanish under the switch, through ModTek, with no Armory
 code), then step 5. Steps 2 to 4 are not needed unless step 1 shows an Armory Heavy Metal weapon to a non-owner.
 Co-op (step 6): UCU lends packs to a guest with `ContentPackIndex.LendContentPacks` (sets `Owned` = true for the
 session), but ModTek's `BetterCPI` copies the owned packs only in `TryFinalizeDataLoad` (start-up) and nothing in
