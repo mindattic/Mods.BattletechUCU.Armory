@@ -37,7 +37,7 @@
     "UIName": "Light PPC",
     "Id": "Weapon_PPC_LPPC_0-ARMORY",
     "Name": "Light PPC",
-    "Details": "A lighter PPC (3060s): half the punch for half the heat, and no minimum range.",
+    "Details": "(Civil War, 3064) A lighter PPC (3060s): half the punch for half the heat, and no minimum range.",
     "Icon": "uixSvgIcon_weapon_Energy"
   },
   "BonusValueA": "",

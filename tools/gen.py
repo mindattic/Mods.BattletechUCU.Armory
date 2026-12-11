@@ -7,6 +7,9 @@ and the AI treat it like the weapon it is built on) and changes the fields in it
 A row whose stock weapon is a DLC's (Heavy Metal's UAC, LB-X, Inferno; read from its asset bundle by tools/dlc.py)
 goes to data/weapon-<pack>/ and data/merges-<pack>/ instead, which mod.json loads with "RequiredContentPack": a player
 without that DLC never sees those weapons.
+Each description starts with the weapon's era and the year it was first built (owner, 2026-12-11): "(Clan Invasion,
+3057) ...". The "year" column is MegaMek's first-built year (prototype, else production) for tabletop weapons; a "~"
+year is a best guess (MechWarrior 5 weapons, which tabletop has no year for).
 Run: python tools/gen.py [path to BATTLETECH-UCU]   (the default is the owner's install)
 """
 import csv, json, os, shutil, sys
@@ -24,6 +27,22 @@ SHOPS = {
     "blackmarket": ["shopdef_Components_special_3"],
 }
 CLAN_TAGS = ["armory_clan"]
+
+
+# BattleTech's timeline eras (Sarna, the official era names): the first year of each.
+ERAS = [(2005, "Age of War"), (2571, "Star League"), (2781, "Early Succession Wars"), (2901, "Late Succession Wars"),
+        (3050, "Clan Invasion"), (3062, "Civil War"), (3068, "Jihad"), (3081, "Early Republic"), (3101, "Late Republic"),
+        (3131, "Dark Age"), (3151, "ilClan")]
+
+
+def era_stamp(year):
+    """'(Star League, 2590)' for a known year, '(Jihad, ~3070)' for a guess ('~3070')."""
+    y = int(year.lstrip("~"))
+    name = ERAS[0][1]
+    for start, n in ERAS:
+        if y >= start:
+            name = n
+    return f"({name}, {year})"
 
 
 def setting(d, key, raw):
@@ -75,7 +94,7 @@ def main():
         lore = r["lore"]
         if lore not in ("tabletop", "MechWarrior 5"):
             raise ValueError(f"{r['code']}: lore must be 'tabletop' or 'MechWarrior 5'")
-        details = r["details"] + ("" if lore == "tabletop" else " (From MechWarrior 5.)")
+        details = era_stamp(r["year"]) + " " + r["details"] + ("" if lore == "tabletop" else " (From MechWarrior 5.)")
         desc.update(Id=wid, Name=r["ui"], UIName=r["ui"], Details=details, Manufacturer="Armory",
                     Purchasable=True, Rarity=1 if r["shop"] == "special" else 2)
         tags = [t for t in base["ComponentTags"]["items"] if t != "component_type_stock"]
@@ -99,10 +118,11 @@ def main():
 
 
 def write_manifest(packs):
-    """mod.json's Manifest: the core folders, plus each DLC's folders loaded only for players who own that DLC."""
+    """mod.json's Manifest: the core folders, plus each DLC's folders loaded only for players who own that DLC; other entries are kept."""
     path = os.path.join(ROOT, "mod.json")
     mod = json.load(open(path, encoding="utf-8"), object_pairs_hook=__import__("collections").OrderedDict)
-    manifest = []
+    # Entries this script doesn't write (the ammo folders, from gen_ammo.py) stay, first.
+    manifest = [e for e in mod.get("Manifest", []) if e.get("Type") not in ("WeaponDef", "AdvancedJSONMerge")]
     for pack in packs:
         suffix = f"-{pack}" if pack else ""
         for kind, folder in (("WeaponDef", "weapon"), ("AdvancedJSONMerge", "merges")):

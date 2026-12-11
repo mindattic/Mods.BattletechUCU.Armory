@@ -37,7 +37,7 @@
     "UIName": "Binary Laser",
     "Id": "Weapon_Laser_BINARY_0-ARMORY",
     "Name": "Binary Laser",
-    "Details": "Two large lasers fused into one beam (the \"Blazer\"): huge damage, huge heat.",
+    "Details": "(Early Succession Wars, 2812) Two large lasers fused into one beam (the \"Blazer\"): huge damage, huge heat.",
     "Icon": "uixSvgIcon_weapon_Energy"
   },
   "BonusValueA": "",

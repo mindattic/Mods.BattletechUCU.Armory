@@ -2,7 +2,7 @@
 
 Formerly **Armory** (renamed 2026-12-11). Installing it removes the old `Mods.BattletechUCU.Armory` folder; the weapons keep their IDs, so saves with them still load.
 
-**64 new weapons** for **BATTLETECH UCU**: 49 from tabletop BattleTech and 15 from MechWarrior 5 (each says so in its description). They reuse BATTLETECH's own models, effects and sounds, and are sold in stores in Campaign and Career **in addition to** the usual stock, never instead of it. 18 build on Heavy Metal's weapons and load only for its owners; the other 46 work in the plain game.
+**64 new weapons** for **BATTLETECH UCU**: 49 from tabletop BattleTech and 15 from MechWarrior 5 (each says so in its description, which starts with its BattleTech era and the year it was first built, e.g. "(Clan Invasion, 3057)": MegaMek's year for tabletop weapons, a best guess marked with ~ for MechWarrior 5's). They reuse BATTLETECH's own models, effects and sounds, and are sold in stores in Campaign and Career **in addition to** the usual stock, never instead of it. 18 build on Heavy Metal's weapons and load only for its owners; the other 46 work in the plain game.
 
 Part of the **BattletechUCU** mods: works alone and with any combination of the others. Built with [BattletechUCU Shared](https://github.com/mindattic/Mods.BattletechUCU.Shared) (the shared build and the nightly UCU watch).
 

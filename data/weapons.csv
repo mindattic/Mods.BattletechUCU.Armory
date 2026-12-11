@@ -1,65 +1,65 @@
-code,base,ui,shop,clan,lore,set,details
-BAC2,Autocannon_AC2,Burst AC/2,special,0,MechWarrior 5,ShotsWhenFired=2;Damage=14;HeatGenerated=5;Description.Cost=70000,A two-round burst version of the AC/2: more damage a turn for a little more heat.
-BAC5,Autocannon_AC5,Burst AC/5,special,0,MechWarrior 5,ShotsWhenFired=2;Damage=25;HeatGenerated=9;Description.Cost=130000,A two-round burst version of the AC/5.
-BAC10,Autocannon_AC10,Burst AC/10,special,0,MechWarrior 5,ShotsWhenFired=2;Damage=33;HeatGenerated=13;Description.Cost=180000,A two-round burst version of the AC/10.
-BAC20,Autocannon_AC20,Burst AC/20,special,0,MechWarrior 5,ShotsWhenFired=2;Damage=55;HeatGenerated=26;Description.Cost=230000,A two-round burst version of the AC/20.
-RAC2,Autocannon_AC2,Rapid AC/2,blackmarket,0,tabletop,ShotsWhenFired=4;Damage=8;HeatGenerated=6;RefireModifier=2;Tonnage=7;InventorySize=2;Description.Cost=160000,"Four light rounds a trigger pull: hard to miss with, hard to fire twice."
-RAC5,Autocannon_AC5,Rapid AC/5,blackmarket,0,tabletop,ShotsWhenFired=4;Damage=14;HeatGenerated=10;RefireModifier=2;Tonnage=9;Description.Cost=260000,Four rounds a trigger pull from an AC/5 frame.
-LMG,MachineGun_MachineGun,Light MG,special,0,tabletop,Damage=2;Tonnage=0.25;MaxRange=120;RangeSplit=120|120|120;Description.Cost=12000,A lighter machine gun with a little more reach and a little less punch.
-HMG,MachineGun_MachineGun,Heavy MG,special,0,tabletop,Damage=5;Tonnage=1;MaxRange=60;RangeSplit=60|60|60;Description.Cost=15000,A heavy machine gun: brutal up close and useless beyond it.
-CLMG,MachineGun_MachineGun,C-Light MG,blackmarket,1,tabletop,Damage=2;Tonnage=0.25;MaxRange=150;RangeSplit=150|150|150;Description.Cost=30000,Clan light machine gun.
-CHMG,MachineGun_MachineGun,C-Heavy MG,blackmarket,1,tabletop,Damage=5;Tonnage=0.5;MaxRange=60;RangeSplit=60|60|60;Description.Cost=35000,Clan heavy machine gun.
-CGAUSS,Gauss_Gauss,C-Gauss Rifle,blackmarket,1,tabletop,Tonnage=12;Description.Cost=1800000,"The Clan Gauss rifle: the same hammer blow, three tons lighter."
-BINARY,Laser_LargeLaser,Binary Laser,special,0,tabletop,Damage=60;HeatGenerated=36;Tonnage=9;InventorySize=4;Description.Cost=900000,"Two large lasers fused into one beam (the ""Blazer""): huge damage, huge heat."
-SBSL,Laser_SmallLaser,SB Small Laser,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=8;HeatGenerated=8;Tonnage=1;Description.Cost=80000,A short-burst small laser: three quick pulses.
-SBML,Laser_MediumLaser,SB Medium Laser,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=10;HeatGenerated=16;Tonnage=2;Description.Cost=180000,A short-burst medium laser: three quick pulses.
-SBLL,Laser_LargeLaser,SB Large Laser,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=16;HeatGenerated=24;Tonnage=7;Description.Cost=420000,A short-burst large laser: three quick pulses.
-SBERLL,Laser_LargeLaserER,SB ER Large Laser,blackmarket,0,MechWarrior 5,ShotsWhenFired=3;Damage=18;HeatGenerated=30;Tonnage=8;Description.Cost=800000,A short-burst ER large laser: three quick pulses at long range.
-XPSL,Laser_SmallLaserPulse,X-Pulse Small,blackmarket,0,tabletop,Damage=40;HeatGenerated=16;AccuracyModifier=-3;Description.Cost=300000,An experimental pulse laser: more accurate and more damaging than a pulse laser
-XPML,Laser_MediumLaserPulse,X-Pulse Medium,blackmarket,0,tabletop,Damage=45;HeatGenerated=26;AccuracyModifier=-3;Description.Cost=700000,An experimental medium pulse laser.
-XPLL,Laser_LargeLaserPulse,X-Pulse Large,blackmarket,0,tabletop,Damage=60;HeatGenerated=40;AccuracyModifier=-3;Description.Cost=1300000,An experimental large pulse laser.
-LPPC,PPC_PPC,Light PPC,special,0,tabletop,Damage=25;HeatGenerated=18;Instability=10;Tonnage=3;InventorySize=2;MinRange=0;Description.Cost=250000,"A lighter PPC (3060s): half the punch for half the heat, and no minimum range."
-HPPC,PPC_PPC,Heavy PPC,blackmarket,0,tabletop,Damage=75;HeatGenerated=52;Instability=30;Tonnage=10;InventorySize=4;Description.Cost=1400000,The Draconis Combine's answer to the Clan ER PPC: a huge bolt for huge heat.
-CERSL,Laser_SmallLaserER,C-ER Small Laser,blackmarket,1,tabletop,Damage=35;HeatGenerated=12;MaxRange=180;RangeSplit=180|180|180;Description.Cost=350000,Clan ER small laser.
-CERML,Laser_MediumLaserER,C-ER Medium Laser,blackmarket,1,tabletop,Damage=40;HeatGenerated=22;MaxRange=420;RangeSplit=300|300|420;Description.Cost=650000,Clan ER medium laser.
-CERLL,Laser_LargeLaserER,C-ER Large Laser,blackmarket,1,tabletop,Damage=55;HeatGenerated=32;Tonnage=4;InventorySize=1;MaxRange=690;RangeSplit=420|420|690;Description.Cost=1100000,Clan ER large laser.
-CSPL,Laser_SmallLaserPulse,C-Small Pulse,blackmarket,1,tabletop,MaxRange=120;RangeSplit=120|120|120;HeatGenerated=10;Description.Cost=350000,Clan small pulse laser.
-CMPL,Laser_MediumLaserPulse,C-Medium Pulse,blackmarket,1,tabletop,MaxRange=360;RangeSplit=240|240|360;HeatGenerated=18;Description.Cost=800000,Clan medium pulse laser.
-CLPL,Laser_LargeLaserPulse,C-Large Pulse,blackmarket,1,tabletop,Damage=55;HeatGenerated=28;Tonnage=6;MaxRange=540;RangeSplit=360|360|540;Description.Cost=1400000,Clan large pulse laser.
-CHSL,Laser_SmallLaser,C-Heavy Small,blackmarket,1,tabletop,Damage=35;HeatGenerated=14;AccuracyModifier=0;Description.Cost=300000,"Clan heavy small laser: big damage, poor accuracy."
-CHML,Laser_MediumLaser,C-Heavy Medium,blackmarket,1,tabletop,Damage=50;HeatGenerated=26;AccuracyModifier=0;InventorySize=2;Description.Cost=700000,"Clan heavy medium laser: big damage, poor accuracy."
-CHLL,Laser_LargeLaser,C-Heavy Large,blackmarket,1,tabletop,Damage=70;HeatGenerated=40;AccuracyModifier=0;Tonnage=4;InventorySize=3;Description.Cost=1200000,"Clan heavy large laser: big damage, poor accuracy."
-CERPPC,PPC_PPCER,C-ER PPC,blackmarket,1,tabletop,Damage=75;HeatGenerated=50;Instability=25;Tonnage=6;InventorySize=2;Description.Cost=2000000,Clan ER PPC.
-CFLAMER,Flamer_Flamer,C-Flamer,blackmarket,1,tabletop,Tonnage=0.5;Description.Cost=40000,Clan flamer.
-SFSRM2,SRM_SRM2,Stream SRM 2,special,0,MechWarrior 5,AccuracyModifier=-1;Description.Cost=35000,A Stream SRM rack: a tighter salvo for a little more money.
-SFSRM4,SRM_SRM4,Stream SRM 4,special,0,MechWarrior 5,AccuracyModifier=-1;Description.Cost=95000,A Stream SRM rack: a tighter salvo for a little more money.
-SFSRM6,SRM_SRM6,Stream SRM 6,special,0,MechWarrior 5,AccuracyModifier=-1;Description.Cost=140000,A Stream SRM rack: a tighter salvo for a little more money.
-CSRM2,SRM_SRM2,C-SRM 2,blackmarket,1,tabletop,Tonnage=0.5;Description.Cost=60000,Clan SRM 2.
-CSRM4,SRM_SRM4,C-SRM 4,blackmarket,1,tabletop,Tonnage=1;Description.Cost=150000,Clan SRM 4.
-CSRM6,SRM_SRM6,C-SRM 6,blackmarket,1,tabletop,Tonnage=1.5;InventorySize=1;Description.Cost=220000,Clan SRM 6.
-CLRM5,LRM_LRM5,C-LRM 5,blackmarket,1,tabletop,MinRange=0;Tonnage=1;Description.Cost=200000,Clan LRM 5: lighter and with no minimum range.
-CLRM10,LRM_LRM10,C-LRM 10,blackmarket,1,tabletop,MinRange=0;Tonnage=2.5;InventorySize=1;Description.Cost=380000,Clan LRM 10: lighter and with no minimum range.
-CLRM15,LRM_LRM15,C-LRM 15,blackmarket,1,tabletop,MinRange=0;Tonnage=3.5;InventorySize=2;Description.Cost=550000,Clan LRM 15: lighter and with no minimum range.
-CLRM20,LRM_LRM20,C-LRM 20,blackmarket,1,tabletop,MinRange=0;Tonnage=5;InventorySize=3;Description.Cost=720000,Clan LRM 20: lighter and with no minimum range.
-HLRM5,LRM_LRM5,Hot-loaded LRM 5,special,0,tabletop,MinRange=0;HeatGenerated=8;Description.Cost=100000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
-HLRM10,LRM_LRM10,Hot-loaded LRM 10,special,0,tabletop,MinRange=0;HeatGenerated=13;Description.Cost=190000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
-HLRM15,LRM_LRM15,Hot-loaded LRM 15,special,0,tabletop,MinRange=0;HeatGenerated=18;Description.Cost=280000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
-HLRM20,LRM_LRM20,Hot-loaded LRM 20,special,0,tabletop,MinRange=0;HeatGenerated=23;Description.Cost=370000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
-LB2XS,Autocannon_LB2X,LB 2-X Slug,special,0,tabletop,ShotsWhenFired=1;Damage=28;Description.Cost=170000,An LB 2-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
-LB5XS,Autocannon_LB5X,LB 5-X Slug,special,0,tabletop,ShotsWhenFired=1;Damage=50;Description.Cost=190000,An LB 5-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
-LB10XS,Autocannon_LB10X,LB 10-X Slug,special,0,tabletop,ShotsWhenFired=1;Damage=66;Description.Cost=250000,An LB 10-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
-LB20XS,Autocannon_LB20X,LB 20-X Slug,special,0,tabletop,ShotsWhenFired=1;Damage=110;Description.Cost=270000,An LB 20-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
-LB2XB,Autocannon_LB2X,LB 2-X Burst,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=10;HeatGenerated=4;Description.Cost=180000,An LB 2-X firing three solid rounds. Needs Heavy Metal.
-LB5XB,Autocannon_LB5X,LB 5-X Burst,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=17;HeatGenerated=8;Description.Cost=210000,An LB 5-X firing three solid rounds. Needs Heavy Metal.
-LB10XB,Autocannon_LB10X,LB 10-X Burst,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=22;HeatGenerated=12;Description.Cost=280000,An LB 10-X firing three solid rounds. Needs Heavy Metal.
-LB20XB,Autocannon_LB20X,LB 20-X Burst,special,0,MechWarrior 5,ShotsWhenFired=3;Damage=37;HeatGenerated=22;Description.Cost=300000,An LB 20-X firing three solid rounds. Needs Heavy Metal.
-CUAC2,Autocannon_UAC2,C-UAC/2,blackmarket,1,tabletop,Tonnage=5;MaxRange=780;RangeSplit=540|540|780;Description.Cost=450000,"Clan Ultra AC/2: lighter, longer reach. Needs Heavy Metal."
-CUAC5,Autocannon_UAC5,C-UAC/5,blackmarket,1,tabletop,Tonnage=7;MaxRange=600;RangeSplit=420|420|600;Description.Cost=500000,"Clan Ultra AC/5: lighter, longer reach. Needs Heavy Metal."
-CUAC10,Autocannon_UAC10,C-UAC/10,blackmarket,1,tabletop,Tonnage=10;MaxRange=510;RangeSplit=360|360|510;Description.Cost=700000,"Clan Ultra AC/10: lighter, longer reach. Needs Heavy Metal."
-CUAC20,Autocannon_UAC20,C-UAC/20,blackmarket,1,tabletop,Tonnage=12;MaxRange=330;RangeSplit=240|240|330;Description.Cost=800000,"Clan Ultra AC/20: lighter, longer reach. Needs Heavy Metal."
-CLB2X,Autocannon_LB2X,C-LB 2-X,blackmarket,1,tabletop,Tonnage=5;MaxRange=780;RangeSplit=540|540|780;Description.Cost=350000,"Clan LB 2-X: lighter, longer reach. Needs Heavy Metal."
-CLB5X,Autocannon_LB5X,C-LB 5-X,blackmarket,1,tabletop,Tonnage=7;MaxRange=600;RangeSplit=420|420|600;Description.Cost=380000,"Clan LB 5-X: lighter, longer reach. Needs Heavy Metal."
-CLB10X,Autocannon_LB10X,C-LB 10-X,blackmarket,1,tabletop,Tonnage=10;InventorySize=3;MaxRange=510;RangeSplit=360|360|510;Description.Cost=500000,"Clan LB 10-X: lighter, longer reach. Needs Heavy Metal."
-CLB20X,Autocannon_LB20X,C-LB 20-X,blackmarket,1,tabletop,Tonnage=12;InventorySize=5;MaxRange=330;RangeSplit=240|240|330;Description.Cost=550000,"Clan LB 20-X: lighter, longer reach. Needs Heavy Metal."
-INF4,Inferno_Inferno2,SRM 4 Inferno,special,0,tabletop,ShotsWhenFired=4;HeatGenerated=6;Tonnage=4;Description.Cost=180000,Four inferno rounds that set the target burning. Needs Heavy Metal.
-INF6,Inferno_Inferno2,SRM 6 Inferno,special,0,tabletop,ShotsWhenFired=6;HeatGenerated=9;Tonnage=5;InventorySize=3;Description.Cost=250000,Six inferno rounds that set the target burning. Needs Heavy Metal.
+code,base,ui,shop,clan,lore,year,set,details
+BAC2,Autocannon_AC2,Burst AC/2,special,0,MechWarrior 5,~3020,ShotsWhenFired=2;Damage=14;HeatGenerated=5;Description.Cost=70000,A two-round burst version of the AC/2: more damage a turn for a little more heat.
+BAC5,Autocannon_AC5,Burst AC/5,special,0,MechWarrior 5,~3020,ShotsWhenFired=2;Damage=25;HeatGenerated=9;Description.Cost=130000,A two-round burst version of the AC/5.
+BAC10,Autocannon_AC10,Burst AC/10,special,0,MechWarrior 5,~3020,ShotsWhenFired=2;Damage=33;HeatGenerated=13;Description.Cost=180000,A two-round burst version of the AC/10.
+BAC20,Autocannon_AC20,Burst AC/20,special,0,MechWarrior 5,~3020,ShotsWhenFired=2;Damage=55;HeatGenerated=26;Description.Cost=230000,A two-round burst version of the AC/20.
+RAC2,Autocannon_AC2,Rapid AC/2,blackmarket,0,tabletop,3060,ShotsWhenFired=4;Damage=8;HeatGenerated=6;RefireModifier=2;Tonnage=7;InventorySize=2;Description.Cost=160000,"Four light rounds a trigger pull: hard to miss with, hard to fire twice."
+RAC5,Autocannon_AC5,Rapid AC/5,blackmarket,0,tabletop,3060,ShotsWhenFired=4;Damage=14;HeatGenerated=10;RefireModifier=2;Tonnage=9;Description.Cost=260000,Four rounds a trigger pull from an AC/5 frame.
+LMG,MachineGun_MachineGun,Light MG,special,0,tabletop,3064,Damage=2;Tonnage=0.25;MaxRange=120;RangeSplit=120|120|120;Description.Cost=12000,A lighter machine gun with a little more reach and a little less punch.
+HMG,MachineGun_MachineGun,Heavy MG,special,0,tabletop,3063,Damage=5;Tonnage=1;MaxRange=60;RangeSplit=60|60|60;Description.Cost=15000,A heavy machine gun: brutal up close and useless beyond it.
+CLMG,MachineGun_MachineGun,C-Light MG,blackmarket,1,tabletop,3055,Damage=2;Tonnage=0.25;MaxRange=150;RangeSplit=150|150|150;Description.Cost=30000,Clan light machine gun.
+CHMG,MachineGun_MachineGun,C-Heavy MG,blackmarket,1,tabletop,3054,Damage=5;Tonnage=0.5;MaxRange=60;RangeSplit=60|60|60;Description.Cost=35000,Clan heavy machine gun.
+CGAUSS,Gauss_Gauss,C-Gauss Rifle,blackmarket,1,tabletop,2822,Tonnage=12;Description.Cost=1800000,"The Clan Gauss rifle: the same hammer blow, three tons lighter."
+BINARY,Laser_LargeLaser,Binary Laser,special,0,tabletop,2812,Damage=60;HeatGenerated=36;Tonnage=9;InventorySize=4;Description.Cost=900000,"Two large lasers fused into one beam (the ""Blazer""): huge damage, huge heat."
+SBSL,Laser_SmallLaser,SB Small Laser,special,0,MechWarrior 5,~3020,ShotsWhenFired=3;Damage=8;HeatGenerated=8;Tonnage=1;Description.Cost=80000,A short-burst small laser: three quick pulses.
+SBML,Laser_MediumLaser,SB Medium Laser,special,0,MechWarrior 5,~3020,ShotsWhenFired=3;Damage=10;HeatGenerated=16;Tonnage=2;Description.Cost=180000,A short-burst medium laser: three quick pulses.
+SBLL,Laser_LargeLaser,SB Large Laser,special,0,MechWarrior 5,~3020,ShotsWhenFired=3;Damage=16;HeatGenerated=24;Tonnage=7;Description.Cost=420000,A short-burst large laser: three quick pulses.
+SBERLL,Laser_LargeLaserER,SB ER Large Laser,blackmarket,0,MechWarrior 5,~3040,ShotsWhenFired=3;Damage=18;HeatGenerated=30;Tonnage=8;Description.Cost=800000,A short-burst ER large laser: three quick pulses at long range.
+XPSL,Laser_SmallLaserPulse,X-Pulse Small,blackmarket,0,tabletop,3057,Damage=40;HeatGenerated=16;AccuracyModifier=-3;Description.Cost=300000,An experimental pulse laser: more accurate and more damaging than a pulse laser
+XPML,Laser_MediumLaserPulse,X-Pulse Medium,blackmarket,0,tabletop,3057,Damage=45;HeatGenerated=26;AccuracyModifier=-3;Description.Cost=700000,An experimental medium pulse laser.
+XPLL,Laser_LargeLaserPulse,X-Pulse Large,blackmarket,0,tabletop,3057,Damage=60;HeatGenerated=40;AccuracyModifier=-3;Description.Cost=1300000,An experimental large pulse laser.
+LPPC,PPC_PPC,Light PPC,special,0,tabletop,3064,Damage=25;HeatGenerated=18;Instability=10;Tonnage=3;InventorySize=2;MinRange=0;Description.Cost=250000,"A lighter PPC (3060s): half the punch for half the heat, and no minimum range."
+HPPC,PPC_PPC,Heavy PPC,blackmarket,0,tabletop,3062,Damage=75;HeatGenerated=52;Instability=30;Tonnage=10;InventorySize=4;Description.Cost=1400000,The Draconis Combine's answer to the Clan ER PPC: a huge bolt for huge heat.
+CERSL,Laser_SmallLaserER,C-ER Small Laser,blackmarket,1,tabletop,2822,Damage=35;HeatGenerated=12;MaxRange=180;RangeSplit=180|180|180;Description.Cost=350000,Clan ER small laser.
+CERML,Laser_MediumLaserER,C-ER Medium Laser,blackmarket,1,tabletop,2822,Damage=40;HeatGenerated=22;MaxRange=420;RangeSplit=300|300|420;Description.Cost=650000,Clan ER medium laser.
+CERLL,Laser_LargeLaserER,C-ER Large Laser,blackmarket,1,tabletop,2820,Damage=55;HeatGenerated=32;Tonnage=4;InventorySize=1;MaxRange=690;RangeSplit=420|420|690;Description.Cost=1100000,Clan ER large laser.
+CSPL,Laser_SmallLaserPulse,C-Small Pulse,blackmarket,1,tabletop,2825,MaxRange=120;RangeSplit=120|120|120;HeatGenerated=10;Description.Cost=350000,Clan small pulse laser.
+CMPL,Laser_MediumLaserPulse,C-Medium Pulse,blackmarket,1,tabletop,2825,MaxRange=360;RangeSplit=240|240|360;HeatGenerated=18;Description.Cost=800000,Clan medium pulse laser.
+CLPL,Laser_LargeLaserPulse,C-Large Pulse,blackmarket,1,tabletop,2820,Damage=55;HeatGenerated=28;Tonnage=6;MaxRange=540;RangeSplit=360|360|540;Description.Cost=1400000,Clan large pulse laser.
+CHSL,Laser_SmallLaser,C-Heavy Small,blackmarket,1,tabletop,3057,Damage=35;HeatGenerated=14;AccuracyModifier=0;Description.Cost=300000,"Clan heavy small laser: big damage, poor accuracy."
+CHML,Laser_MediumLaser,C-Heavy Medium,blackmarket,1,tabletop,3057,Damage=50;HeatGenerated=26;AccuracyModifier=0;InventorySize=2;Description.Cost=700000,"Clan heavy medium laser: big damage, poor accuracy."
+CHLL,Laser_LargeLaser,C-Heavy Large,blackmarket,1,tabletop,3057,Damage=70;HeatGenerated=40;AccuracyModifier=0;Tonnage=4;InventorySize=3;Description.Cost=1200000,"Clan heavy large laser: big damage, poor accuracy."
+CERPPC,PPC_PPCER,C-ER PPC,blackmarket,1,tabletop,2823,Damage=75;HeatGenerated=50;Instability=25;Tonnage=6;InventorySize=2;Description.Cost=2000000,Clan ER PPC.
+CFLAMER,Flamer_Flamer,C-Flamer,blackmarket,1,tabletop,2820,Tonnage=0.5;Description.Cost=40000,Clan flamer.
+SFSRM2,SRM_SRM2,Stream SRM 2,special,0,MechWarrior 5,~3020,AccuracyModifier=-1;Description.Cost=35000,A Stream SRM rack: a tighter salvo for a little more money.
+SFSRM4,SRM_SRM4,Stream SRM 4,special,0,MechWarrior 5,~3020,AccuracyModifier=-1;Description.Cost=95000,A Stream SRM rack: a tighter salvo for a little more money.
+SFSRM6,SRM_SRM6,Stream SRM 6,special,0,MechWarrior 5,~3020,AccuracyModifier=-1;Description.Cost=140000,A Stream SRM rack: a tighter salvo for a little more money.
+CSRM2,SRM_SRM2,C-SRM 2,blackmarket,1,tabletop,2820,Tonnage=0.5;Description.Cost=60000,Clan SRM 2.
+CSRM4,SRM_SRM4,C-SRM 4,blackmarket,1,tabletop,2820,Tonnage=1;Description.Cost=150000,Clan SRM 4.
+CSRM6,SRM_SRM6,C-SRM 6,blackmarket,1,tabletop,2820,Tonnage=1.5;InventorySize=1;Description.Cost=220000,Clan SRM 6.
+CLRM5,LRM_LRM5,C-LRM 5,blackmarket,1,tabletop,2820,MinRange=0;Tonnage=1;Description.Cost=200000,Clan LRM 5: lighter and with no minimum range.
+CLRM10,LRM_LRM10,C-LRM 10,blackmarket,1,tabletop,2820,MinRange=0;Tonnage=2.5;InventorySize=1;Description.Cost=380000,Clan LRM 10: lighter and with no minimum range.
+CLRM15,LRM_LRM15,C-LRM 15,blackmarket,1,tabletop,2820,MinRange=0;Tonnage=3.5;InventorySize=2;Description.Cost=550000,Clan LRM 15: lighter and with no minimum range.
+CLRM20,LRM_LRM20,C-LRM 20,blackmarket,1,tabletop,2820,MinRange=0;Tonnage=5;InventorySize=3;Description.Cost=720000,Clan LRM 20: lighter and with no minimum range.
+HLRM5,LRM_LRM5,Hot-loaded LRM 5,special,0,tabletop,~3058,MinRange=0;HeatGenerated=8;Description.Cost=100000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
+HLRM10,LRM_LRM10,Hot-loaded LRM 10,special,0,tabletop,~3058,MinRange=0;HeatGenerated=13;Description.Cost=190000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
+HLRM15,LRM_LRM15,Hot-loaded LRM 15,special,0,tabletop,~3058,MinRange=0;HeatGenerated=18;Description.Cost=280000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
+HLRM20,LRM_LRM20,Hot-loaded LRM 20,special,0,tabletop,~3058,MinRange=0;HeatGenerated=23;Description.Cost=370000,"LRMs hot-loaded with the safeties off: no minimum range, a little more heat."
+LB2XS,Autocannon_LB2X,LB 2-X Slug,special,0,tabletop,3055,ShotsWhenFired=1;Damage=28;Description.Cost=170000,An LB 2-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
+LB5XS,Autocannon_LB5X,LB 5-X Slug,special,0,tabletop,3055,ShotsWhenFired=1;Damage=50;Description.Cost=190000,An LB 5-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
+LB10XS,Autocannon_LB10X,LB 10-X Slug,special,0,tabletop,2590,ShotsWhenFired=1;Damage=66;Description.Cost=250000,An LB 10-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
+LB20XS,Autocannon_LB20X,LB 20-X Slug,special,0,tabletop,3055,ShotsWhenFired=1;Damage=110;Description.Cost=270000,An LB 20-X firing solid slugs: one accurate round instead of a spread. Needs Heavy Metal.
+LB2XB,Autocannon_LB2X,LB 2-X Burst,special,0,MechWarrior 5,~3055,ShotsWhenFired=3;Damage=10;HeatGenerated=4;Description.Cost=180000,An LB 2-X firing three solid rounds. Needs Heavy Metal.
+LB5XB,Autocannon_LB5X,LB 5-X Burst,special,0,MechWarrior 5,~3055,ShotsWhenFired=3;Damage=17;HeatGenerated=8;Description.Cost=210000,An LB 5-X firing three solid rounds. Needs Heavy Metal.
+LB10XB,Autocannon_LB10X,LB 10-X Burst,special,0,MechWarrior 5,~2590,ShotsWhenFired=3;Damage=22;HeatGenerated=12;Description.Cost=280000,An LB 10-X firing three solid rounds. Needs Heavy Metal.
+LB20XB,Autocannon_LB20X,LB 20-X Burst,special,0,MechWarrior 5,~3055,ShotsWhenFired=3;Damage=37;HeatGenerated=22;Description.Cost=300000,An LB 20-X firing three solid rounds. Needs Heavy Metal.
+CUAC2,Autocannon_UAC2,C-UAC/2,blackmarket,1,tabletop,2825,Tonnage=5;MaxRange=780;RangeSplit=540|540|780;Description.Cost=450000,"Clan Ultra AC/2: lighter, longer reach. Needs Heavy Metal."
+CUAC5,Autocannon_UAC5,C-UAC/5,blackmarket,1,tabletop,2825,Tonnage=7;MaxRange=600;RangeSplit=420|420|600;Description.Cost=500000,"Clan Ultra AC/5: lighter, longer reach. Needs Heavy Metal."
+CUAC10,Autocannon_UAC10,C-UAC/10,blackmarket,1,tabletop,2825,Tonnage=10;MaxRange=510;RangeSplit=360|360|510;Description.Cost=700000,"Clan Ultra AC/10: lighter, longer reach. Needs Heavy Metal."
+CUAC20,Autocannon_UAC20,C-UAC/20,blackmarket,1,tabletop,2825,Tonnage=12;MaxRange=330;RangeSplit=240|240|330;Description.Cost=800000,"Clan Ultra AC/20: lighter, longer reach. Needs Heavy Metal."
+CLB2X,Autocannon_LB2X,C-LB 2-X,blackmarket,1,tabletop,2824,Tonnage=5;MaxRange=780;RangeSplit=540|540|780;Description.Cost=350000,"Clan LB 2-X: lighter, longer reach. Needs Heavy Metal."
+CLB5X,Autocannon_LB5X,C-LB 5-X,blackmarket,1,tabletop,2824,Tonnage=7;MaxRange=600;RangeSplit=420|420|600;Description.Cost=380000,"Clan LB 5-X: lighter, longer reach. Needs Heavy Metal."
+CLB10X,Autocannon_LB10X,C-LB 10-X,blackmarket,1,tabletop,2824,Tonnage=10;InventorySize=3;MaxRange=510;RangeSplit=360|360|510;Description.Cost=500000,"Clan LB 10-X: lighter, longer reach. Needs Heavy Metal."
+CLB20X,Autocannon_LB20X,C-LB 20-X,blackmarket,1,tabletop,2824,Tonnage=12;InventorySize=5;MaxRange=330;RangeSplit=240|240|330;Description.Cost=550000,"Clan LB 20-X: lighter, longer reach. Needs Heavy Metal."
+INF4,Inferno_Inferno2,SRM 4 Inferno,special,0,tabletop,~2380,ShotsWhenFired=4;HeatGenerated=6;Tonnage=4;Description.Cost=180000,Four inferno rounds that set the target burning. Needs Heavy Metal.
+INF6,Inferno_Inferno2,SRM 6 Inferno,special,0,tabletop,~2380,ShotsWhenFired=6;HeatGenerated=9;Tonnage=5;InventorySize=3;Description.Cost=250000,Six inferno rounds that set the target burning. Needs Heavy Metal.

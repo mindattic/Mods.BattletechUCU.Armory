@@ -37,7 +37,7 @@
     "UIName": "Heavy MG",
     "Id": "Weapon_MachineGun_HMG_0-ARMORY",
     "Name": "Heavy MG",
-    "Details": "A heavy machine gun: brutal up close and useless beyond it.",
+    "Details": "(Civil War, 3063) A heavy machine gun: brutal up close and useless beyond it.",
     "Icon": "uixSvgIcon_weapon_Support"
   },
   "BonusValueA": "",

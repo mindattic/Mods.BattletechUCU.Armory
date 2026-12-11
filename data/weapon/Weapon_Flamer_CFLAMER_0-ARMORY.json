@@ -37,7 +37,7 @@
     "UIName": "C-Flamer",
     "Id": "Weapon_Flamer_CFLAMER_0-ARMORY",
     "Name": "C-Flamer",
-    "Details": "Clan flamer.",
+    "Details": "(Early Succession Wars, 2820) Clan flamer.",
     "Icon": "uixSvgIcon_weapon_Support"
   },
   "BonusValueA": "* 4 Ammo",

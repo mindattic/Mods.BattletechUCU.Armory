@@ -37,7 +37,7 @@
     "UIName": "SRM 6 Inferno",
     "Id": "Weapon_Inferno_INF6_0-ARMORY",
     "Name": "SRM 6 Inferno",
-    "Details": "Six inferno rounds that set the target burning. Needs Heavy Metal.",
+    "Details": "(Age of War, ~2380) Six inferno rounds that set the target burning. Needs Heavy Metal.",
     "Icon": "uixSvgIcon_weapon_Missile"
   },
   "BonusValueA": "* 8 Volleys",
